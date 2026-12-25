@@ -1,3 +1,7 @@
+---
+title: Codebase Sketch
+---
+
 # Codebase Sketch — `Senet-code/senet-demo`
 
 **Document Status:** Confirmed pre-implementation sketch (Iteration 1, Stage 2: Codebase Sketching; synchronized in Iteration 2)  

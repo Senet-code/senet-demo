@@ -1,14 +1,18 @@
+---
+title: 05. Agent Workflow
+---
+
 # 05. Agent Workflow
 
 **Section Status:** Planned (**Confirmed:** no agent-workflow specifications authored yet beyond root governance and lifecycle diagram)
 
 ## Purpose & Scope
 
-This section is reserved for documentation of Senet's agent orchestration model, task decomposition workflow, human-in-the-loop approval gates, and tool boundaries (`Inferred` from directory structure and [`AGENTS.md`](../../AGENTS.md) §6, §13).
+This section is reserved for documentation of Senet's agent orchestration model, task decomposition workflow, human-in-the-loop approval gates, and tool boundaries (`Inferred` from directory structure and [`AGENTS.md`](https://github.com/Senet-code/senet-demo/blob/main/AGENTS.md) §6, §13).
 
 ## Existing Related Artifacts
 
-- [`AGENTS.md`](../../AGENTS.md) (§6, §12, §13) — defines the eight-stage engineering lifecycle, reporting requirements, and approval gates currently governing repository work.
+- [`AGENTS.md`](https://github.com/Senet-code/senet-demo/blob/main/AGENTS.md) (§6, §12, §13) — defines the eight-stage engineering lifecycle, reporting requirements, and approval gates currently governing repository work.
 - [Agent Workflow Diagram (`agent-workflow.mmd`)](../../architecture/diagrams/agent-workflow.mmd) — Mermaid diagram of the eight-stage lifecycle and documented feedback loops.
 
 ## Planned Documents
@@ -19,4 +23,4 @@ This section is reserved for documentation of Senet's agent orchestration model,
 
 ---
 
-**Navigation:** [Documentation Portal Home](../../index.md) · [Repository README](../../README.md) · [Previous: 04. Model Infrastructure](../04-model-infrastructure/README.md) · [Next: 06. Implementation](../06-implementation/README.md)
+**Navigation:** [Documentation Portal Home](../../index.md) · [Repository README](https://github.com/Senet-code/senet-demo#readme) · [Previous: 04. Model Infrastructure](../04-model-infrastructure/README.md) · [Next: 06. Implementation](../06-implementation/README.md)

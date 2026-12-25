@@ -1,10 +1,14 @@
+---
+title: 02. Requirements
+---
+
 # 02. Requirements
 
 **Section Status:** Planned (**Confirmed:** no requirements documents authored yet)
 
 ## Purpose & Scope
 
-This section is reserved for formal project requirements and gap analysis (`Inferred` from directory structure and [`AGENTS.md`](../../AGENTS.md) §3, §6), translating project goals into verifiable outcomes, constraints, acceptance criteria, and known edge cases before architecture and implementation decisions are made.
+This section is reserved for formal project requirements and gap analysis (`Inferred` from directory structure and [`AGENTS.md`](https://github.com/Senet-code/senet-demo/blob/main/AGENTS.md) §3, §6), translating project goals into verifiable outcomes, constraints, acceptance criteria, and known edge cases before architecture and implementation decisions are made.
 
 ## Existing Documents
 
@@ -18,4 +22,4 @@ None yet. Current open questions requiring maintainer decisions are tracked in [
 
 ---
 
-**Navigation:** [Documentation Portal Home](../../index.md) · [Repository README](../../README.md) · [Previous: 01. Project Overview](../01-project-overview/README.md) · [Next: 03. Architecture](../03-architecture/README.md)
+**Navigation:** [Documentation Portal Home](../../index.md) · [Repository README](https://github.com/Senet-code/senet-demo#readme) · [Previous: 01. Project Overview](../01-project-overview/README.md) · [Next: 03. Architecture](../03-architecture/README.md)

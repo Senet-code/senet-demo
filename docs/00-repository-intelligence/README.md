@@ -1,10 +1,14 @@
+---
+title: 00. Repository Intelligence
+---
+
 # 00. Repository Intelligence
 
 **Section Status:** Populated (**Confirmed**)
 
 ## Purpose & Scope
 
-This section captures evidence-based baseline intelligence about `Senet-code/senet-demo` — covering the **Repository Discovery**, **Repository Understanding**, and **Codebase Sketching** stages of the engineering lifecycle documented in [`AGENTS.md`](../../AGENTS.md) (§3, §4, §6).
+This section captures evidence-based baseline intelligence about `Senet-code/senet-demo` — covering the **Repository Discovery**, **Repository Understanding**, and **Codebase Sketching** stages of the engineering lifecycle documented in [`AGENTS.md`](https://github.com/Senet-code/senet-demo/blob/main/AGENTS.md) (§3, §4, §6).
 
 All findings in this section separate **Confirmed** repository facts from **Proposed** project goals, **Inferred** interpretations, and **Unknown** items.
 
@@ -27,4 +31,4 @@ All findings in this section separate **Confirmed** repository facts from **Prop
 
 ---
 
-**Navigation:** [Documentation Portal Home](../../index.md) · [Repository README](../../README.md) · [Next: 01. Project Overview](../01-project-overview/README.md)
+**Navigation:** [Documentation Portal Home](../../index.md) · [Repository README](https://github.com/Senet-code/senet-demo#readme) · [Next: 01. Project Overview](../01-project-overview/README.md)

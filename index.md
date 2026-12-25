@@ -1,3 +1,7 @@
+---
+title: Senet Technical Documentation Portal
+---
+
 # Senet Technical Documentation Portal
 
 Welcome to the technical documentation portal for **`Senet-code/senet-demo`**.
@@ -5,8 +9,8 @@ Welcome to the technical documentation portal for **`Senet-code/senet-demo`**.
 This portal documents the **engineering and technical aspects of Senet** — a graduation-project platform intended to support an agentic software development lifecycle. It is published directly from the repository's `main` branch as Markdown-first documentation.
 
 - **GitHub Repository:** [https://github.com/Senet-code/senet-demo](https://github.com/Senet-code/senet-demo)
-- **Repository Index (`README.md`):** [README.md](README.md)
-- **Engineering Governance (`AGENTS.md`):** [AGENTS.md](AGENTS.md)
+- **Repository README:** [Senet-code/senet-demo#readme](https://github.com/Senet-code/senet-demo#readme)
+- **Engineering Governance (`AGENTS.md`):** [AGENTS.md on GitHub](https://github.com/Senet-code/senet-demo/blob/main/AGENTS.md)
 
 > **Current Status (`Confirmed`):** This repository currently contains engineering governance, repository intelligence documentation, and structural/lifecycle Mermaid diagrams. Application code (`src/`), tests (`tests/`), dependency manifests, and CI workflows (`.github/workflows/`) have **not yet been implemented**. Capabilities described in `AGENTS.md` as project goals remain **Proposed** until backed by implementation and verification.
 

@@ -1,3 +1,7 @@
+---
+title: Repository Map
+---
+
 # Repository Map — `Senet-code/senet-demo`
 
 **Document Status:** Confirmed structural map (Iteration 1, Stage 2: Repository Understanding; synchronized in Iteration 2)  
