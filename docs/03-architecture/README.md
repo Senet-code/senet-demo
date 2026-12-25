@@ -15,8 +15,8 @@ Durable architectural decisions are recorded separately in `architecture/decisio
 ## Existing Related Artifacts
 
 - [Codebase Sketch](../00-repository-intelligence/codebase-sketch.md) — confirms current pre-implementation state and lists architectural boundaries that cannot yet be sketched.
-- [Repository Map Diagram (`repository-map.mmd`)](../../architecture/diagrams/repository-map.mmd) — actual repository layout.
-- [Agent Workflow Diagram (`agent-workflow.mmd`)](../../architecture/diagrams/agent-workflow.mmd) — eight-stage engineering lifecycle from `AGENTS.md` §6.
+- **Repository Map Diagram:** [Rendered SVG](../../assets/diagrams/repository-map.svg) · [Canonical Mermaid Source (`repository-map.mmd`)](https://github.com/Senet-code/senet-demo/blob/main/architecture/diagrams/repository-map.mmd) — actual repository layout.
+- **Agent Workflow Diagram:** [Rendered SVG](../../assets/diagrams/agent-workflow.svg) · [Canonical Mermaid Source (`agent-workflow.mmd`)](https://github.com/Senet-code/senet-demo/blob/main/architecture/diagrams/agent-workflow.mmd) — eight-stage engineering lifecycle from `AGENTS.md` §6.
 - `architecture/decisions/` — currently empty (`.gitkeep` only); no ADRs recorded yet.
 
 ## Planned Documents

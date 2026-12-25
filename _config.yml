@@ -1,0 +1,10 @@
+title: Senet Technical Documentation
+baseurl: "/senet-demo"
+
+exclude:
+  - scripts/
+  - node_modules/
+  - README.md
+  - AGENTS.md
+  - .jekyll-cache/
+  - _site/

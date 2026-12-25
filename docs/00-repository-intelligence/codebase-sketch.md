@@ -8,7 +8,7 @@ title: Codebase Sketch
 **Verified Against `main` Commit:** `676638100fe1aa744dd9b765250292575a71576dd433e3185bb1a1f2daf7ea8a`  
 **Prior Baseline Reference:** `docs/00-repository-intelligence/repository-inventory.md` (baseline `8d4352e`, merged via PR `#2` at `2960a6e`)  
 **Inspection Date:** 2026-12-25  
-**Companion Diagrams:** `architecture/diagrams/repository-map.mmd`, `architecture/diagrams/agent-workflow.mmd`
+**Companion Diagrams:** [Repository Map SVG](../../assets/diagrams/repository-map.svg) ([source](https://github.com/Senet-code/senet-demo/blob/main/architecture/diagrams/repository-map.mmd)), [Agent Workflow SVG](../../assets/diagrams/agent-workflow.svg) ([source](https://github.com/Senet-code/senet-demo/blob/main/architecture/diagrams/agent-workflow.mmd))
 
 > **Evidence Classification Key (`AGENTS.md` §3)**
 > - **Confirmed:** Directly supported by repository files, Git history, local filesystem inspection, or GitHub metadata.

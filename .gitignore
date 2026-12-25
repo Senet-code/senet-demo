@@ -1,0 +1,10 @@
+# Generated Mermaid SVG diagrams (built in CI / locally, not committed)
+assets/diagrams/
+
+# Jekyll build artifacts and cache
+_site/
+.jekyll-cache/
+.jekyll-metadata
+
+# Node.js dependencies for diagram rendering tooling
+node_modules/

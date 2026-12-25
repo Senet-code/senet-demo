@@ -22,8 +22,8 @@ All findings in this section separate **Confirmed** repository facts from **Prop
 
 ## Related Diagrams
 
-- [Repository Map Diagram (`repository-map.mmd`)](../../architecture/diagrams/repository-map.mmd)
-- [Agent Workflow Diagram (`agent-workflow.mmd`)](../../architecture/diagrams/agent-workflow.mmd)
+- **Repository Map:** [Rendered SVG](../../assets/diagrams/repository-map.svg) · [Canonical Mermaid Source (`repository-map.mmd`)](https://github.com/Senet-code/senet-demo/blob/main/architecture/diagrams/repository-map.mmd)
+- **Agent Workflow:** [Rendered SVG](../../assets/diagrams/agent-workflow.svg) · [Canonical Mermaid Source (`agent-workflow.mmd`)](https://github.com/Senet-code/senet-demo/blob/main/architecture/diagrams/agent-workflow.mmd)
 
 ## Planned Future Updates
 

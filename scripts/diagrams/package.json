@@ -1,0 +1,12 @@
+{
+  "name": "senet-diagram-renderer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build-time Mermaid (.mmd) to SVG renderer for Senet documentation",
+  "scripts": {
+    "render": "node render-diagrams.mjs"
+  },
+  "devDependencies": {
+    "@mermaid-js/mermaid-cli": "12.2.0"
+  }
+}

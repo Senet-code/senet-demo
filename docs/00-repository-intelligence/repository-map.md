@@ -8,7 +8,7 @@ title: Repository Map
 **Verified Against `main` Commit:** `676638100fe1aa744dd9b765250292575a71576dd433e3185bb1a1f2daf7ea8a`  
 **Prior Baseline References:** `docs/00-repository-intelligence/repository-inventory.md` (baseline `8d4352e`, merged via PR `#2` at `2960a6e`)  
 **Inspection Date:** 2026-12-25  
-**Companion Diagram:** `architecture/diagrams/repository-map.mmd`
+**Companion Diagram:** [Rendered SVG](../../assets/diagrams/repository-map.svg) · [Canonical Mermaid Source (`architecture/diagrams/repository-map.mmd`)](https://github.com/Senet-code/senet-demo/blob/main/architecture/diagrams/repository-map.mmd)
 
 > **Evidence Classification Key (`AGENTS.md` §3)**
 > - **Confirmed:** Directly supported by repository files, Git history, local filesystem inspection, or GitHub metadata.
@@ -73,6 +73,12 @@ Complete repository layout on `main` at commit `6766381` (verified via Git histo
 ```
 
 *\*Note: Iteration 2 (`docs/markdown-pages-portal`) expands `README.md`, adds root `index.md` for the GitHub Pages portal, and adds section-level `README.md` indexes across `docs/00-repository-intelligence/` through `docs/07-evaluation/`.*
+
+### Visual Repository Map
+
+![Repository Map](../../assets/diagrams/repository-map.svg)
+
+*Canonical Mermaid source: [`architecture/diagrams/repository-map.mmd`](https://github.com/Senet-code/senet-demo/blob/main/architecture/diagrams/repository-map.mmd)*
 
 ---
 
