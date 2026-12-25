@@ -1,0 +1,30 @@
+# 00. Repository Intelligence
+
+**Section Status:** Populated (**Confirmed**)
+
+## Purpose & Scope
+
+This section captures evidence-based baseline intelligence about `Senet-code/senet-demo` — covering the **Repository Discovery**, **Repository Understanding**, and **Codebase Sketching** stages of the engineering lifecycle documented in [`AGENTS.md`](../../AGENTS.md) (§3, §4, §6).
+
+All findings in this section separate **Confirmed** repository facts from **Proposed** project goals, **Inferred** interpretations, and **Unknown** items.
+
+## Existing Documents
+
+| Document | Status | Description |
+| --- | --- | --- |
+| [Repository Inventory](repository-inventory.md) | Confirmed (Merged via PR `#2`) | Stage 1 baseline inventory of repository profile, remote branches, commit history, directory/file layout, stack/readiness gaps, and maintainer decisions. |
+| [Repository Map](repository-map.md) | Confirmed (Merged via PR `#3`) | Structural map of existing directories, file roles, documentation organization, GitHub workflow, artifact relationships, and missing structural components. |
+| [Codebase Sketch](codebase-sketch.md) | Confirmed (Merged via PR `#3`) | Pre-implementation codebase sketch confirming zero executable code/tests/manifests and separating conceptual Senet goals from confirmed reality. |
+
+## Related Diagrams
+
+- [Repository Map Diagram (`repository-map.mmd`)](../../architecture/diagrams/repository-map.mmd)
+- [Agent Workflow Diagram (`agent-workflow.mmd`)](../../architecture/diagrams/agent-workflow.mmd)
+
+## Planned Future Updates
+
+- **Planned:** Incremental updates to `repository-map.md` and `codebase-sketch.md` once application code, tests, manifests, or CI workflows are introduced (`AGENTS.md` §3, §4).
+
+---
+
+**Navigation:** [Documentation Portal Home](../../index.md) · [Repository README](../../README.md) · [Next: 01. Project Overview](../01-project-overview/README.md)

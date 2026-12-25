@@ -1,2 +1,52 @@
 # senet-demo
-A demo of Senet, an agentic workflow platform for software engineering
+
+A demo repository for **Senet**, a graduation-project platform intended to support an agentic software development lifecycle (SDLC).
+
+- **Published Documentation Portal:** [https://senet-code.github.io/senet-demo/](https://senet-code.github.io/senet-demo/) (published from `main` via GitHub Pages)
+- **Portal Landing Page Source:** [`index.md`](index.md)
+- **Agent Engineering Governance:** [`AGENTS.md`](AGENTS.md)
+
+---
+
+## Current Project Status
+
+| Area | Status | Summary |
+| --- | --- | --- |
+| **Documentation & Governance** | **Confirmed (Active)** | Root governance ([`AGENTS.md`](AGENTS.md)), Repository Intelligence docs ([`docs/00-repository-intelligence/`](docs/00-repository-intelligence/README.md)), and baseline Mermaid diagrams ([`architecture/diagrams/`](architecture/diagrams/repository-map.mmd)) are present on `main`. |
+| **Application Implementation** | **Confirmed (Not Yet Started)** | `src/`, `tests/`, and `.github/workflows/` currently contain only `.gitkeep` placeholders. No application code, tests, dependency manifests, or build/run commands exist yet. |
+| **Platform & Model Integrations** | **Proposed (Not Implemented)** | Agentic SDLC automation and model integrations (direct provider APIs, LiteLLM, OmniRoute, Ollama, user-provided API keys, adaptive routing) described in [`AGENTS.md`](AGENTS.md) are project intentions, not implemented features. |
+
+---
+
+## Documentation Navigation
+
+All technical documentation is organized into eight numbered sections under `docs/`:
+
+| Section | Index | Status |
+| --- | --- | --- |
+| **00. Repository Intelligence** | [Repository Intelligence](docs/00-repository-intelligence/README.md) | Populated (Inventory, Map, Codebase Sketch) |
+| **01. Project Overview** | [Project Overview](docs/01-project-overview/README.md) | Planned (Index only) |
+| **02. Requirements** | [Requirements](docs/02-requirements/README.md) | Planned (Index only) |
+| **03. Architecture** | [Architecture](docs/03-architecture/README.md) | Planned (Index only) |
+| **04. Model Infrastructure** | [Model Infrastructure](docs/04-model-infrastructure/README.md) | Planned (Index only) |
+| **05. Agent Workflow** | [Agent Workflow](docs/05-agent-workflow/README.md) | Planned (Index only) |
+| **06. Implementation** | [Implementation](docs/06-implementation/README.md) | Planned (Index only) |
+| **07. Evaluation** | [Evaluation](docs/07-evaluation/README.md) | Planned (Index only) |
+
+---
+
+## Architecture Diagrams & Decision Records
+
+- **Architecture Diagrams (`architecture/diagrams/`):**
+  - [Repository Map Diagram (`repository-map.mmd`)](architecture/diagrams/repository-map.mmd) — actual repository structure and artifact relationships.
+  - [Agent Workflow Diagram (`agent-workflow.mmd`)](architecture/diagrams/agent-workflow.mmd) — eight-stage engineering lifecycle documented in [`AGENTS.md`](AGENTS.md) §6.
+- **Architecture Decision Records (`architecture/decisions/`):**
+  - Reserved for durable ADRs per [`AGENTS.md`](AGENTS.md) §5 (currently empty; no ADRs have been recorded yet).
+
+---
+
+## Governance & Contribution Workflow
+
+- **Engineering Rules:** All contributors and AI coding agents follow [`AGENTS.md`](AGENTS.md), including evidence classifications (**Confirmed**, **Proposed**, **Inferred**, **Unknown**) and the eight-stage lifecycle.
+- **GitHub Flow (`AGENTS.md` §11):** Keep `main` stable, create focused feature branches using descriptive prefixes (`docs/`, `feat/`, `fix/`, `refactor/`, `test/`), validate changes before handoff, and open a pull request targeting `main` for review.
+- **Documentation Synchronization (`AGENTS.md` §10):** Keep `README.md`, `index.md`, `docs/`, `architecture/diagrams/`, and `architecture/decisions/` synchronized as the repository evolves.
