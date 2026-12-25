@@ -23,6 +23,17 @@
 
 No programming language, framework, database, model-provider SDK, build tool, or deployment target has been implemented yet (**Confirmed**). All agentic SDLC capabilities and AI/LLM integrations described in `AGENTS.md` (direct provider APIs, LiteLLM, OmniRoute, Ollama, user-provided API keys, adaptive routing) are explicitly **Proposed** intentions rather than implemented features.
 
+### Inspection Methodology
+
+Findings in this inventory are grounded in four evidence sources inspected directly against `Senet-code/senet-demo`:
+
+| Evidence Source | Inspection Commands / Methods | Findings Supported |
+| --- | --- | --- |
+| **Repository files** | Direct reads of `AGENTS.md` and `README.md` | Project context, governance rules, lifecycle stages, proposed AI/LLM integrations, documentation assessment |
+| **Local filesystem** | `find . -not -path './.git/*' -not -path './.git' -ls` | Complete directory tree, 0-byte `.gitkeep` placeholders, file sizes, and absence of source, tests, manifests, CI, and hygiene files |
+| **Git history & remote refs** | `git status --short --branch`, `git remote -v`, `git branch -a`, `git ls-remote --heads origin`, `git config --get-all remote.origin.fetch`, `git tag -l`, `git stash list`, `git log --all --stat --format=fuller` | Baseline commit `8d4352e`, full commit history, tags, local single-branch fetch refspec, and complete remote branch heads |
+| **GitHub metadata** | `gh repo view Senet-code/senet-demo`, `gh api repos/Senet-code/senet-demo/branches`, `gh pr list --state all`, `gh issue list --state all` | Public visibility, default branch, license status (`null`), enabled repository features, classic branch protection flag (`protected: false`), and PR/issue history |
+
 ---
 
 ## 2. Repository Profile
@@ -33,14 +44,25 @@ No programming language, framework, database, model-provider SDK, build tool, or
 | Visibility | Public (`isPrivate: false`) | Confirmed | `gh repo view Senet-code/senet-demo` |
 | Repository Description | "A demo of Senet, an agentic workflow platform for software engineering" | Confirmed | `README.md` L2, GitHub metadata |
 | Project Context | Graduation-project platform intended to support an agentic SDLC, with research and potential startup ambitions | Confirmed (as stated project context) | `AGENTS.md` §1 (L11–L20) |
-| Default Branch | `main` | Confirmed | `git branch -a`, GitHub metadata (`defaultBranchRef`) |
-| Current Working Branch | `docs/repository-intelligence` (created from `main` at `8d4352e`) | Confirmed | `git status --short --branch` |
-| Remote Branches (at baseline) | `origin/main` only (`origin/HEAD -> origin/main`) | Confirmed | `git fetch --all --prune`, `git branch -a` |
+| Default Branch | `main` | Confirmed | `git ls-remote --heads origin`, GitHub metadata (`defaultBranchRef`) |
+| Current Working Branch | `docs/repository-intelligence` (created after baseline from `main` at `8d4352e`) | Confirmed | `git status --short --branch` |
+| Remote Branches (at baseline) | `main` (`8d4352e`) and `docs/root-agents` (`7acbc79`, merged via PR `#1` and retained on `origin`) | Confirmed | `git ls-remote --heads origin`, `gh api repos/Senet-code/senet-demo/branches` |
+| Remote Branches (created after baseline) | `docs/repository-intelligence` (created for Iteration 1 inventory / PR `#2`) | Confirmed | `git ls-remote --heads origin`, `gh api repos/Senet-code/senet-demo/branches` |
 | Tags / Releases | None | Confirmed | `git tag -l` (empty) |
 | Open / Closed Issues | 0 issues | Confirmed | `gh issue list --state all` |
-| Pull Requests | 1 merged PR: `#1` (`docs/root-agents` -> `main`, merged 2026-12-24T23:13:39Z) | Confirmed | `gh pr list --state all`, commit `8d4352e` |
+| Pull Requests | Baseline: 1 merged PR (`#1`, `docs/root-agents` -> `main`, merged 2026-12-24T23:13:39Z). Post-baseline: 1 open PR (`#2`, `docs/repository-intelligence` -> `main`) | Confirmed | `gh pr list --state all`, commit `8d4352e` |
 | License | None configured (`licenseInfo: null`, no `LICENSE` file) | Confirmed | `gh repo view`, repository file listing |
 | GitHub Features Enabled | Issues, Wiki, Projects enabled | Confirmed | `gh repo view` |
+
+### Branch Inventory
+
+| Branch | Lifecycle Timing | Tip Commit | Remote Status & Notes | Evidence |
+| --- | --- | --- | --- | --- |
+| `main` | Existed at baseline | `8d4352e` | Default branch on `origin`; classic branch protection `protected: false` | `git ls-remote --heads origin`, `gh api repos/Senet-code/senet-demo/branches` |
+| `docs/root-agents` | Existed at baseline | `7acbc79` | Merged into `main` via PR `#1`, still present on `origin`; `protected: false` | `git ls-remote --heads origin`, `gh api repos/Senet-code/senet-demo/branches`, `gh pr list --state all` |
+| `docs/repository-intelligence` | Created after baseline | Iteration 1 branch tip | Created from `main` (`8d4352e`) for this inventory task (PR `#2`); `protected: false` | `git status --short --branch`, `git ls-remote --heads origin` |
+
+> **Clone Refspec Note (`Confirmed`):** The local clone was configured with a single-branch fetch refspec (`remote.origin.fetch = +refs/heads/main:refs/remotes/origin/main`), so `git branch -a` alone only listed `origin/main`. Querying `origin` directly via `git ls-remote --heads origin` and the GitHub Branches API confirmed that `docs/root-agents` remained present on the remote at baseline.
 
 ### Commit History
 
@@ -57,7 +79,7 @@ All commits on `main` as of inspection (`git log --all --stat --format=fuller`):
 
 - **Branching & PR Strategy (`Confirmed`):** `AGENTS.md` §11 mandates GitHub Flow: keep `main` stable, work on focused feature branches with descriptive prefixes (`feat/`, `fix/`, `docs/`, `refactor/`, `test/`), and merge via pull requests. PR `#1` (`docs/root-agents` -> `main`) confirms this workflow is actively used.
 - **Agent-Assisted Workflow (`Confirmed`):** Commits `44d5b6a` and `7acbc79` include `Co-authored-by: copilot-swe-agent[bot]` trailers, and `AGENTS.md` defines an 8-stage agentic engineering lifecycle (§6: Repository Discovery -> Repository Understanding -> Codebase Sketching -> Gap Analysis -> Design and Planning -> Implementation -> Validation and Review -> Documentation Synchronization).
-- **Branch Protection & Review Enforcement (`Unknown`):** No in-repo governance files (`CODEOWNERS`, PR templates, issue templates, workflow checks) exist, and GitHub branch protection rules on `main` were not verifiable from repository files alone.
+- **Branch Protection & Review Enforcement (`Confirmed` / `Unknown`):** No in-repo governance files (`CODEOWNERS`, PR templates, issue templates, workflow checks) exist, and the GitHub Branches API reports `protected: false` on `main`, `docs/root-agents`, and `docs/repository-intelligence` (**Confirmed**). Whether separate GitHub repository rulesets are configured was not queried (**Unknown**).
 
 ---
 
@@ -197,6 +219,8 @@ Complete repository tree at baseline commit `8d4352e` (excluding `.git/` interna
 
 ### Confirmed
 - Repository `Senet-code/senet-demo` is public on GitHub with default branch `main` and 4 commits (`8eefa47`, `44d5b6a`, `7acbc79`, `8d4352e`).
+- At baseline (`8d4352e`), two remote branches existed on `origin`: `main` (`8d4352e`) and `docs/root-agents` (`7acbc79`, merged via PR `#1` and retained on `origin`); `docs/repository-intelligence` was created afterward for this Iteration 1 task (PR `#2`).
+- Classic branch protection is reported as `protected: false` on `main`, `docs/root-agents`, and `docs/repository-intelligence` via `gh api repos/Senet-code/senet-demo/branches`.
 - Only `README.md` (3 lines) and `AGENTS.md` (237 lines) contain content; all 13 subdirectories contain only 0-byte `.gitkeep` files.
 - No source code, tests, dependency manifests, build/lint/test commands, CI workflows, ADRs, diagrams, `.gitignore`, or `LICENSE` exist.
 - GitHub Flow is documented in `AGENTS.md` §11 and was followed for PR `#1` (`docs/root-agents` -> `main`).
@@ -216,7 +240,7 @@ Complete repository tree at baseline commit `8d4352e` (excluding `.git/` interna
 - Target programming language(s), runtime(s), web/CLI/API framework(s), and package manager(s).
 - Target database/storage layer and deployment topology (local-only, self-hosted, cloud-hosted, or hybrid).
 - Exact scope of `senet-demo` (MVP/demo deliverables vs. full graduation-project requirements).
-- Whether GitHub branch protection rules or required status checks are enabled on `main`.
+- Whether separate GitHub repository rulesets or required status checks are configured on `main` (classic branch protection is confirmed `false`).
 - Intended open-source or proprietary license terms.
 - Security/vulnerability reporting channel (`AGENTS.md` §9 mentions "established private process where available").
 
