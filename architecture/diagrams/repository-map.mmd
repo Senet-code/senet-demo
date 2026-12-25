@@ -1,10 +1,11 @@
 flowchart TD
-    %% Actual Repository Structure — Senet-code/senet-demo (verified against main @ 2960a6e + Stage 2 branch docs/repository-sketch)
+    %% Actual Repository Structure — Senet-code/senet-demo (verified against main @ 6766381 + Iteration 2 docs portal)
     %% No application source modules or runtime components exist.
 
     subgraph ROOT["Repository Root (/)"]
         AGENTS["AGENTS.md\n(Confirmed: Root Agent Governance Guide)"]
-        README["README.md\n(Confirmed: Minimal Repo Stub)"]
+        README["README.md\n(Confirmed: Root Documentation Hub)"]
+        INDEX["index.md\n(Iteration 2: GitHub Pages Portal Home)"]
     end
 
     subgraph GITHUB[".github/"]
@@ -15,25 +16,26 @@ flowchart TD
         DEC["architecture/decisions/\n(.gitkeep only — Reserved for ADRs)"]
         subgraph DIAG["architecture/diagrams/"]
             DIAG_KEEP[".gitkeep"]
-            DIAG_MAP["repository-map.mmd\n(Stage 2: Actual Repo Structure)"]
-            DIAG_WF["agent-workflow.mmd\n(Stage 2: 8-Stage Lifecycle)"]
+            DIAG_MAP["repository-map.mmd\n(Confirmed on main @ 6766381)"]
+            DIAG_WF["agent-workflow.mmd\n(Confirmed on main @ 6766381)"]
         end
     end
 
     subgraph DOCS["docs/ (Numbered Documentation Pipeline)"]
         subgraph D00["docs/00-repository-intelligence/"]
             D00_KEEP[".gitkeep"]
+            D00_IDX["README.md\n(Iteration 2: Section Index)"]
             INV["repository-inventory.md\n(Confirmed on main @ 2960a6e)"]
-            MAP["repository-map.md\n(Stage 2: Structural Map)"]
-            SKETCH["codebase-sketch.md\n(Stage 2: Pre-Implementation Sketch)"]
+            MAP["repository-map.md\n(Confirmed on main @ 6766381)"]
+            SKETCH["codebase-sketch.md\n(Confirmed on main @ 6766381)"]
         end
-        D01["docs/01-project-overview/\n(.gitkeep only — Empty)"]
-        D02["docs/02-requirements/\n(.gitkeep only — Empty)"]
-        D03["docs/03-architecture/\n(.gitkeep only — Empty)"]
-        D04["docs/04-model-infrastructure/\n(.gitkeep only — Empty)"]
-        D05["docs/05-agent-workflow/\n(.gitkeep only — Empty)"]
-        D06["docs/06-implementation/\n(.gitkeep only — Empty)"]
-        D07["docs/07-evaluation/\n(.gitkeep only — Empty)"]
+        D01["docs/01-project-overview/\n(README.md index + .gitkeep — Planned)"]
+        D02["docs/02-requirements/\n(README.md index + .gitkeep — Planned)"]
+        D03["docs/03-architecture/\n(README.md index + .gitkeep — Planned)"]
+        D04["docs/04-model-infrastructure/\n(README.md index + .gitkeep — Planned)"]
+        D05["docs/05-agent-workflow/\n(README.md index + .gitkeep — Planned)"]
+        D06["docs/06-implementation/\n(README.md index + .gitkeep — Planned)"]
+        D07["docs/07-evaluation/\n(README.md index + .gitkeep — Planned)"]
     end
 
     subgraph CODE["Reserved Code & Test Placeholders (No Implementation)"]

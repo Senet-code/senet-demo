@@ -1,8 +1,12 @@
+---
+title: Codebase Sketch
+---
+
 # Codebase Sketch — `Senet-code/senet-demo`
 
-**Document Status:** Confirmed pre-implementation sketch (Iteration 1, Stage 2: Codebase Sketching)  
-**Verified Against `main` Commit:** `2960a6ef3627ab46797468ce622bd2690553fafad325c38fe9b10d568f664a90`  
-**Prior Baseline Reference:** `docs/00-repository-intelligence/repository-inventory.md` (baseline `8d4352e`, merged via PR `#2`)  
+**Document Status:** Confirmed pre-implementation sketch (Iteration 1, Stage 2: Codebase Sketching; synchronized in Iteration 2)  
+**Verified Against `main` Commit:** `676638100fe1aa744dd9b765250292575a71576dd433e3185bb1a1f2daf7ea8a`  
+**Prior Baseline Reference:** `docs/00-repository-intelligence/repository-inventory.md` (baseline `8d4352e`, merged via PR `#2` at `2960a6e`)  
 **Inspection Date:** 2026-12-25  
 **Companion Diagrams:** `architecture/diagrams/repository-map.mmd`, `architecture/diagrams/agent-workflow.mmd`
 
@@ -16,14 +20,14 @@
 
 ## 1. Current Implementation Status
 
-`Senet-code/senet-demo` is in a **pre-implementation scaffold state** (**Confirmed**). Verification of `main` at commit `2960a6e` confirms:
+`Senet-code/senet-demo` is in a **pre-implementation scaffold state** (**Confirmed**). Verification of `main` at commit `6766381` confirms:
 
 - **Application source code:** None (`src/` contains only a 0-byte `.gitkeep` file).
 - **Automated tests:** None (`tests/` contains only a 0-byte `.gitkeep` file).
 - **Dependency manifests or lockfiles:** None.
 - **Build, lint, type-check, or run scripts:** None.
 - **CI/CD pipelines:** None (`.github/workflows/` contains only `.gitkeep`).
-- **Populated repository artifacts:** Only `AGENTS.md`, `README.md`, and `docs/00-repository-intelligence/repository-inventory.md` exist on `main` (plus the four Stage 2 documentation/diagram deliverables on branch `docs/repository-sketch`).
+- **Populated repository artifacts on `main` (`6766381`):** `AGENTS.md`, `README.md`, `docs/00-repository-intelligence/repository-inventory.md` (PR `#2`), plus `repository-map.md`, `codebase-sketch.md`, `architecture/diagrams/repository-map.mmd`, and `architecture/diagrams/agent-workflow.mmd` (merged via PR `#3`).
 
 ---
 
@@ -57,7 +61,7 @@ No `main` file, CLI entry point, HTTP handler, package script, `Makefile`, or co
 ## 5. Current Data Flows
 
 - **Runtime Application Data Flows (`Confirmed`):** None exist. There is no data ingestion, persistence, API request/response handling, or model inference flow in the repository.
-- **Development Workflow Flow (`Confirmed`):** The only active flow is the GitHub Flow documentation workflow (`AGENTS.md` §11, evidenced by PR `#1` and PR `#2`):
+- **Development Workflow Flow (`Confirmed`):** The only active flow is the GitHub Flow documentation workflow (`AGENTS.md` §11, evidenced by PR `#1`, PR `#2`, and PR `#3`):
   - Maintainer or agent inspects `main` -> creates a prefixed feature branch -> authors documentation -> reviews diff -> opens a PR targeting `main` -> maintainer merges into `main`.
 
 ---
@@ -66,7 +70,7 @@ No `main` file, CLI entry point, HTTP handler, package script, `Makefile`, or co
 
 | Integration Area | Current Status | Classification | Evidence |
 | --- | --- | --- | --- |
-| **GitHub (Git remote, PRs, Issues)** | Active repository host (`https://github.com/Senet-code/senet-demo`) | Confirmed | `git remote -v`, PR `#1`, PR `#2` |
+| **GitHub (Git remote, PRs, Issues, Pages)** | Active repository host (`https://github.com/Senet-code/senet-demo`) and GitHub Pages documentation site (`https://senet-code.github.io/senet-demo/`, `main` `/`) | Confirmed | `git remote -v`, PR `#1`–`#3`, `gh api repos/Senet-code/senet-demo/pages` |
 | **AI / LLM Providers (Direct APIs, LiteLLM, OmniRoute, Ollama)** | Not integrated in code | **Proposed** | `AGENTS.md` §1 (L22–L26) explicitly classifies these as intentions |
 | **Databases / External Storage** | None | Confirmed (absent) / Unknown (target) | No schema, driver, or config files exist |
 | **CI/CD Runners (GitHub Actions)** | Directory scaffolded only (`.github/workflows/.gitkeep`), no workflows active | Confirmed (absent) | `.github/workflows/` listing |

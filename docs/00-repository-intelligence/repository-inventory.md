@@ -1,3 +1,7 @@
+---
+title: Repository Inventory
+---
+
 # Repository Inventory — `Senet-code/senet-demo`
 
 **Document Status:** Confirmed baseline inventory (Iteration 1: Repository Discovery & Inventory)  
