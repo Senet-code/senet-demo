@@ -13,7 +13,9 @@ This section is reserved for documentation of Senet's agent orchestration model,
 ## Existing Related Artifacts
 
 - [`AGENTS.md`](https://github.com/Senet-code/senet-demo/blob/main/AGENTS.md) (§6, §12, §13) — defines the eight-stage engineering lifecycle, reporting requirements, and approval gates currently governing repository work.
-- [Agent Workflow Diagram (`agent-workflow.mmd`)](../../architecture/diagrams/agent-workflow.mmd) — Mermaid diagram of the eight-stage lifecycle and documented feedback loops.
+- **Agent Workflow Diagram:** [Rendered SVG](../../assets/diagrams/agent-workflow.svg) · [Canonical Mermaid Source (`agent-workflow.mmd`)](https://github.com/Senet-code/senet-demo/blob/main/architecture/diagrams/agent-workflow.mmd)
+
+![Agent Engineering Lifecycle](../../assets/diagrams/agent-workflow.svg)
 
 ## Planned Documents
 

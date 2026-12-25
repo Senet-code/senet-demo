@@ -23,8 +23,22 @@ Start here to understand the verified state of the repository:
 - [Repository Inventory](docs/00-repository-intelligence/repository-inventory.md) — Stage 1 baseline inventory of repository files, Git history, readiness, and open maintainer decisions.
 - [Repository Map](docs/00-repository-intelligence/repository-map.md) — Confirmed structural map of directories, files, governance, and missing components.
 - [Codebase Sketch](docs/00-repository-intelligence/codebase-sketch.md) — Confirmed pre-implementation status and clearly separated conceptual overview.
-- [Repository Map Diagram (`repository-map.mmd`)](architecture/diagrams/repository-map.mmd) — Mermaid diagram of the actual repository layout.
-- [Agent Workflow Diagram (`agent-workflow.mmd`)](architecture/diagrams/agent-workflow.mmd) — Mermaid diagram of the eight-stage engineering lifecycle defined in `AGENTS.md`.
+
+### Architecture Diagrams
+
+Diagrams are authored in Mermaid (`architecture/diagrams/*.mmd`) and automatically rendered to SVG (`assets/diagrams/*.svg`) during the GitHub Pages build.
+
+#### Repository Map
+
+![Repository Map](assets/diagrams/repository-map.svg)
+
+*Canonical Mermaid source: [`architecture/diagrams/repository-map.mmd`](https://github.com/Senet-code/senet-demo/blob/main/architecture/diagrams/repository-map.mmd)*
+
+#### Agent Engineering Lifecycle
+
+![Agent Engineering Lifecycle](assets/diagrams/agent-workflow.svg)
+
+*Canonical Mermaid source: [`architecture/diagrams/agent-workflow.mmd`](https://github.com/Senet-code/senet-demo/blob/main/architecture/diagrams/agent-workflow.mmd)*
 
 ---
 

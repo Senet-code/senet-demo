@@ -1,0 +1,83 @@
+name: Build and Deploy GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: "scripts/diagrams/package-lock.json"
+
+      - name: Install Mermaid CLI dependencies
+        run: npm --prefix scripts/diagrams ci
+
+      - name: Render Mermaid diagrams to SVG
+        run: npm --prefix scripts/diagrams run render
+
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v6
+
+      - name: Build Jekyll site
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+
+      - name: Verify generated SVGs in Jekyll output
+        run: |
+          shopt -s nullglob
+          mmd_files=(architecture/diagrams/*.mmd)
+          if [ ${#mmd_files[@]} -eq 0 ]; then
+            echo "Error: No .mmd source files found under architecture/diagrams/"
+            exit 1
+          fi
+          for src in "${mmd_files[@]}"; do
+            base="$(basename "$src" .mmd)"
+            svg="_site/assets/diagrams/${base}.svg"
+            if [ ! -s "$svg" ]; then
+              echo "Error: Missing or empty rendered SVG in Jekyll output: $svg"
+              exit 1
+            fi
+            echo "Verified: $svg"
+          done
+
+      - name: Upload Pages artifact
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ./_site
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

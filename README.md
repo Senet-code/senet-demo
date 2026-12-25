@@ -37,11 +37,30 @@ All technical documentation is organized into eight numbered sections under `doc
 
 ## Architecture Diagrams & Decision Records
 
-- **Architecture Diagrams (`architecture/diagrams/`):**
-  - [Repository Map Diagram (`repository-map.mmd`)](architecture/diagrams/repository-map.mmd) — actual repository structure and artifact relationships.
-  - [Agent Workflow Diagram (`agent-workflow.mmd`)](architecture/diagrams/agent-workflow.mmd) — eight-stage engineering lifecycle documented in [`AGENTS.md`](AGENTS.md) §6.
+- **Canonical Mermaid Sources (`architecture/diagrams/`):**
+  - [Repository Map (`architecture/diagrams/repository-map.mmd`)](architecture/diagrams/repository-map.mmd) — actual repository structure and artifact relationships.
+  - [Agent Workflow (`architecture/diagrams/agent-workflow.mmd`)](architecture/diagrams/agent-workflow.mmd) — eight-stage engineering lifecycle documented in [`AGENTS.md`](AGENTS.md) §6.
+- **Rendered Diagrams (GitHub Pages):** View rendered SVGs visually in the [Documentation Portal](https://senet-code.github.io/senet-demo/).
 - **Architecture Decision Records (`architecture/decisions/`):**
   - Reserved for durable ADRs per [`AGENTS.md`](AGENTS.md) §5 (currently empty; no ADRs have been recorded yet).
+
+---
+
+## Diagram Rendering & GitHub Pages Publishing
+
+- **Source of Truth:** Author and edit diagrams as `.mmd` files in `architecture/diagrams/`. Do not commit generated `.svg` files (`assets/diagrams/` is ignored by Git).
+- **Automated SVG Generation:** During CI builds, [`scripts/diagrams/render-diagrams.mjs`](scripts/diagrams/render-diagrams.mjs) discovers every `architecture/diagrams/*.mmd` file and renders a matching SVG into `assets/diagrams/` using the pinned `@mermaid-js/mermaid-cli` dependency in [`scripts/diagrams/package.json`](scripts/diagrams/package.json). Any invalid Mermaid syntax fails the build.
+- **Adding or Modifying a Diagram:**
+  1. Add or update `architecture/diagrams/<name>.mmd`.
+  2. Reference the rendered SVG in Markdown pages using relative image syntax (e.g., `![Title](assets/diagrams/<name>.svg)` from root or `![Title](../../assets/diagrams/<name>.svg)` from `docs/<section>/`) and optionally link the canonical `.mmd` source file on GitHub.
+- **Local Validation:**
+  ```bash
+  npm --prefix scripts/diagrams ci
+  npm --prefix scripts/diagrams run render
+  ```
+- **CI & GitHub Pages Deployment ([`.github/workflows/pages.yml`](.github/workflows/pages.yml)):**
+  - Pull requests targeting `main` render all `.mmd` diagrams, build the Jekyll site, and verify every generated SVG is present in `_site/assets/diagrams/` without deploying.
+  - Pushes to `main` (or manual `workflow_dispatch` runs on `main`) run the same build/validation steps and deploy the resulting Pages artifact to [https://senet-code.github.io/senet-demo/](https://senet-code.github.io/senet-demo/).
 
 ---
 
