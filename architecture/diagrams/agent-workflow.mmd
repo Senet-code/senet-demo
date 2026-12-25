@@ -1,0 +1,27 @@
+flowchart TD
+    %% Eight-Stage Agent Engineering Lifecycle documented in AGENTS.md Section 6 (L119-L123)
+    %% Feedback loops reflect explicit rules in AGENTS.md Sections 3, 4, 6, 8, 10, and 13.
+
+    S1["1. Repository Discovery\n(AGENTS.md S3: Inspect root, Git state, docs, manifests)"]
+    S2["2. Repository Understanding\n(AGENTS.md S3: Trace responsibilities; classify findings)"]
+    S3["3. Codebase Sketching\n(AGENTS.md S4: Map components, boundaries, flows; label proposals)"]
+    S4["4. Gap Analysis\n(AGENTS.md S3: Compare confirmed current state vs. target)"]
+    S5["5. Design and Planning\n(AGENTS.md S5, S6: Decompose tasks, tradeoffs, seek approval)"]
+    S6["6. Implementation\n(AGENTS.md S7: Smallest coherent change, explicit errors, tests)"]
+    S7["7. Validation and Review\n(AGENTS.md S8, S11: Run checks, inspect diff, open PR)"]
+    S8["8. Documentation Synchronization\n(AGENTS.md S10: Update README, docs/, diagrams, ADRs)"]
+
+    %% Primary Sequential Lifecycle (AGENTS.md S6)
+    S1 --> S2
+    S2 --> S3
+    S3 --> S4
+    S4 --> S5
+    S5 --> S6
+    S6 --> S7
+    S7 --> S8
+
+    %% Documented Feedback Loops
+    S5 -.->|"Consequential ambiguity or approval needed (S6, S13)"| S4
+    S7 -.->|"Checks fail or review finds defects/scope issues (S8, S11)"| S6
+    S6 -.->|"Change materially alters architecture (S4)"| S3
+    S8 -.->|"Follow-up work via Git diffs & changed files (S3)"| S1
