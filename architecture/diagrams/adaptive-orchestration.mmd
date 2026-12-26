@@ -1,0 +1,19 @@
+---
+title: Proposed · Adaptive orchestration
+---
+flowchart TB
+    E["Current project evidence and task"]
+    F["Filter by permissions, capability,<br/>context, availability and budget"]
+    Q{"Eligible pairing?"}
+    M["Evaluate manual choice or<br/>compare candidates automatically"]
+    A["Record and authorize assignment"]
+    V["Record actual model, outcomes and usage"]
+    X["Pause or stop with reason"]
+    C["Finish with recorded evidence"]
+    E --> F --> Q
+    Q -->|"Yes"| M --> A --> V
+    Q -->|"No"| X
+    V -->|"Permitted reassessment"| E
+    V -->|"Budget exhausted"| X
+    V -->|"Complete"| C
+    %% Iteration 3.8 PR B · Conceptual proposal

@@ -1,0 +1,26 @@
+---
+title: Proposed · Execution Workflow Graph
+---
+flowchart TB
+    O["Observe"]
+    P["Plan"]
+    A["Allocate"]
+    G{"Authorized and within limits?"}
+    H["Pause for human review"]
+    X["Execute in sandbox"]
+    V["Validate"]
+    R["Replan affected work"]
+    C["Complete and record"]
+    T["End with explicit incomplete outcome"]
+    K["Checkpoint with revision,<br/>plan version and attempt"]
+    O --> P --> A --> G
+    G -->|"Eligible"| X --> V
+    G -->|"Approval required"| H
+    H -->|"Decision received"| G
+    G -->|"Denied or exhausted"| T
+    V -->|"Current checks pass"| C
+    V -->|"Changed premise or failure"| R --> P
+    R -->|"Recovery blocked"| T
+    X -.-> K
+    V -.-> K
+    %% Iteration 3.8 PR B · Conceptual proposal

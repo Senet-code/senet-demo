@@ -1,0 +1,18 @@
+---
+title: Proposed · Development roadmap
+---
+flowchart TB
+    A["Weeks 1–4<br/>Requirements and design"]
+    B["Weeks 5–10<br/>Repository intelligence"]
+    C["Weeks 5–10<br/>Execution adapters"]
+    D["Weeks 5–10<br/>Hybrid model access"]
+    E["Weeks 11–15<br/>Persistent state"]
+    F["Weeks 16–21<br/>Adaptive orchestration"]
+    G["Weeks 22–26<br/>Replanning and integration"]
+    H["Weeks 27–32<br/>Evaluation and gated experiments"]
+    I["Weeks 33–36<br/>Paper and presentation"]
+    A --> B --> E --> F
+    A --> C --> F
+    A --> D --> F
+    F --> G --> H --> I
+    %% Iteration 3.8 PR B · Conceptual proposal

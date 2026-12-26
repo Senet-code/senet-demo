@@ -4,26 +4,18 @@ title: 03. Architecture
 
 # 03. Architecture
 
-**Section Status:** Planned (**Confirmed:** no system architecture narratives or ADRs authored yet)
+**Proposed · Iteration 3.8.** The proposed layers, graph ownership and technology choices support the initial research platform. The repository baseline and proposed runtime diagrams describe different stages of work.
 
-## Purpose & Scope
+## Documents
 
-This section is reserved for system architecture documentation (`Inferred` from directory structure and [`AGENTS.md`](https://github.com/Senet-code/senet-demo/blob/main/AGENTS.md) §5, §10), covering verified component boundaries, data flows, external integration contracts, tradeoffs, and failure modes once requirements are confirmed.
+| Document | Coverage |
+| --- | --- |
+| [Proposed architecture](proposed-architecture.md) | Layers, replaceable boundaries and traceability to RR1–RR8 and C1–C4 |
+| [Project graph architecture](project-graph-architecture.md) | Project knowledge, dependency plans and execution state |
+| [Technology assessment](technology-assessment.md) | Build versus reuse, alternatives, licensing and verification |
+| [Security and trust boundaries](security-and-trust-boundaries.md) | Proposed permissions, isolation, credential handling and tool governance |
 
-Durable architectural decisions are recorded separately in `architecture/decisions/` (ADRs), and visual diagrams are stored in `architecture/diagrams/` (`AGENTS.md` §5, §10).
-
-## Existing Related Artifacts
-
-- [Codebase Sketch](../00-repository-intelligence/codebase-sketch.md) — confirms current pre-implementation state and lists architectural boundaries that cannot yet be sketched.
-- **Repository Map Diagram:** [Rendered SVG](../../assets/diagrams/repository-map.svg) · [Canonical Mermaid Source (`repository-map.mmd`)](https://github.com/Senet-code/senet-demo/blob/main/architecture/diagrams/repository-map.mmd) — actual repository layout.
-- **Agent Workflow Diagram:** [Rendered SVG](../../assets/diagrams/agent-workflow.svg) · [Canonical Mermaid Source (`agent-workflow.mmd`)](https://github.com/Senet-code/senet-demo/blob/main/architecture/diagrams/agent-workflow.mmd) — eight-stage engineering lifecycle from `AGENTS.md` §6.
-- `architecture/decisions/` — currently empty (`.gitkeep` only); no ADRs recorded yet.
-
-## Planned Documents
-
-- **Planned:** System Architecture Overview (after technology stack and scope are decided).
-- **Planned:** Component Boundaries & Data-Flow Specifications.
-- **Planned:** Initial Architecture Decision Records in `architecture/decisions/` (stack selection, runtime interface, persistence, and provider boundaries).
+Iteration 4 owns detailed interfaces, persistence specifications and any approved ADRs. The [repository baseline](../00-repository-intelligence/gap-analysis.md) records the implemented documentation pipeline.
 
 ---
 

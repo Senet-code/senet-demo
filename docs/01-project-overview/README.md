@@ -19,6 +19,7 @@ Start with the confirmed product direction. Use the comparisons to assess the pr
 | [Competitor analysis](competitor-analysis.md) | Primary sources and capability matrix |
 | [Related work](related-work.md) | Agent engineering and agents for engineering across ten domains, with a [coverage matrix](related-work.md#qualitative-coverage-matrix) |
 | [Research gap analysis](research-gap-analysis.md) | Prior work on G1–G8 and the proposed central contribution C2 |
+| [Technical feasibility](feasibility-analysis.md) | Planning constraints, feasibility gates, resource estimation and risks |
 
 ## Planned Documents
 

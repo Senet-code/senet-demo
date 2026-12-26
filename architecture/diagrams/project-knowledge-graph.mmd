@@ -1,0 +1,19 @@
+---
+title: Proposed · Project Knowledge Graph
+---
+flowchart TB
+    R["Requirement"]
+    A["Component and design decision"]
+    F["File, module and symbol"]
+    T["Test and check evidence"]
+    H["Execution and resource observations"]
+    V["Observed revision, source,<br/>freshness and uncertainty"]
+    R -->|"Constrains"| A
+    A -->|"Implemented in"| F
+    F -->|"Calls or imports may cycle"| F
+    T -->|"Validates"| R
+    T -->|"Exercises"| F
+    H -->|"Records outcomes"| T
+    V -.->|"Qualifies graph facts"| F
+    V -.->|"Qualifies graph facts"| T
+    %% Iteration 3.8 PR B · Conceptual proposal

@@ -1,0 +1,17 @@
+---
+title: Proposed · Proof of concept dependencies
+---
+flowchart TB
+    F["Shared fixtures, safety boundaries and handoff fields"]
+    A["01 · Repository intelligence"]
+    B["02 · Agent execution"]
+    C["03 · Hybrid model gateway"]
+    D["04 · Persistent project state"]
+    E["05 · Adaptive orchestration"]
+    G["06 · Selective replanning"]
+    H["07 · Research evaluation"]
+    F --> A --> D --> E
+    F --> B --> E
+    F --> C --> E
+    E --> G --> H
+    %% Iteration 3.8 PR B · Conceptual proposal

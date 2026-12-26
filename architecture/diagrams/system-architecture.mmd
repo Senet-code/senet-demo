@@ -1,0 +1,19 @@
+---
+title: Proposed · Layered system architecture
+---
+flowchart TB
+    I["User interface, CLI or API<br/>Human review and approval"]
+    S["Senet intelligence<br/>State and retrieval · Planning and allocation<br/>Impact analysis · Validation policy"]
+    W["Workflow runtime<br/>Conditional transitions and checkpoints"]
+    X["Execution adapters and isolated tools<br/>Git, skills and candidate MCP"]
+    M["Model access<br/>Local and approved cloud endpoints"]
+    P["Persistence, redacted telemetry<br/>and scoped credentials"]
+    I -->|"Authorized request"| S
+    S -->|"Versioned plan and decisions"| W
+    W -->|"Authorized attempt"| X
+    X -->|"Bound assignment"| M
+    X -->|"Artifacts and outcomes"| S
+    W -.->|"Checkpoints and traces"| P
+    S -.->|"Project evidence"| P
+    M -.->|"Credential references and usage"| P
+    %% Iteration 3.8 PR B · Conceptual proposal

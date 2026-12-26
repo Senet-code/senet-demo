@@ -18,6 +18,7 @@ This section is reserved for testing strategy, validation procedures, CI/CD veri
 - [Repository Inventory](../00-repository-intelligence/repository-inventory.md) (§6) — historical baseline before documentation CI.
 - [Research requirements](../02-requirements/research-requirements.md) — preliminary comparisons for PR C to develop into an evaluation protocol.
 - [Optional comparisons and future benchmarks](../02-requirements/research-requirements.md#optional-extensions-for-pr-c) — investigations for consideration, including the boundary between existing projects and greenfield evaluation.
+- [Resource estimation](../01-project-overview/feasibility-analysis.md#resource-estimation) sets out pilot measurements. The [research evaluation PoC](../06-implementation/proof-of-concept-roadmap.md#poc-07-research-evaluation) defines the proposed evidence gate.
 
 ## Planned Documents
 

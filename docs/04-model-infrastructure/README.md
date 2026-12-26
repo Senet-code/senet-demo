@@ -4,23 +4,16 @@ title: 04. Model Infrastructure
 
 # 04. Model Infrastructure
 
-**Section Status:** Planned (**Confirmed:** no model-provider integrations or infrastructure documents authored yet)
+**Proposed · Iteration 3.8.** The hybrid proposal applies the same eligibility criteria to cloud and local models. Senet would own assignment and use an adapter for model access.
 
-## Purpose & Scope
+## Documents
 
-This section is reserved for documentation of Senet's model-provider boundaries, model selection/routing design, and credential security (`Inferred` from directory structure and [`AGENTS.md`](https://github.com/Senet-code/senet-demo/blob/main/AGENTS.md) §1, §5, §9).
+| Document | Coverage |
+| --- | --- |
+| [Hybrid model infrastructure](hybrid-model-infrastructure.md) | Local and cloud paths, provider access, fallback authority and OmniRoute alternatives |
+| [Adaptive allocation](adaptive-allocation.md) | Eligibility, profiling, manual choice, policy and evidence |
 
-> **Important (`AGENTS.md` §1 L21–L26):** Integrations mentioned in `AGENTS.md` — including direct provider APIs, LiteLLM, OmniRoute, Ollama, user-provided API keys, secure credential management, manual model selection, and adaptive routing across cloud and local models — are **Proposed** project intentions, not implemented capabilities.
-
-## Existing Documents
-
-None yet. See [Codebase Sketch](../00-repository-intelligence/codebase-sketch.md) (*Conceptual Senet System — Not Yet Implemented*) for a summary of the proposed concepts cited from [`AGENTS.md`](https://github.com/Senet-code/senet-demo/blob/main/AGENTS.md).
-
-## Planned Documents
-
-- **Planned:** Model Provider Boundary & Integration Design (after maintainers choose the initial provider path).
-- **Planned:** Model Selection & Routing Strategy (distinguishing manual selection from any future adaptive routing).
-- **Planned:** Credential Management & Security Design (addressing encryption, access control, scope, retention, redaction, rotation, and deletion per `AGENTS.md` §9).
+The [security proposal](../03-architecture/security-and-trust-boundaries.md) covers credential and data boundaries. Iteration 4 owns the allocation algorithm.
 
 ---
 
