@@ -1,0 +1,15 @@
+---
+title: Proposed · research traceability
+---
+flowchart TB
+    A["PR A · Gaps, contributions<br/>questions and requirements"]
+    B["PR B · Three graphs<br/>and seven PoC gates"]
+    C["PR C · E1–E4 and<br/>controlled configurations"]
+    D["Pinned benchmark tasks<br/>and scheduled events"]
+    M["Acceptance, recovery, resource<br/>and continuity measures"]
+    R["Paired or clustered analysis<br/>with uncertainty"]
+    A --> B --> C
+    A -->|"Primary outcomes"| M
+    D -->|"Frozen before evaluation"| C
+    C --> M --> R
+    %% Iteration 3.8 PR C · Research proposal

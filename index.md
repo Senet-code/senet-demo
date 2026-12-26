@@ -24,6 +24,10 @@ The [research questions and hypotheses](docs/02-requirements/research-requiremen
 
 Review the [feasibility assessment and risks](docs/01-project-overview/feasibility-analysis.md), the [proposed system architecture](docs/03-architecture/proposed-architecture.md) and the [proof-of-concept gates](docs/06-implementation/proof-of-concept-roadmap.md).
 
+## Research evaluation
+
+See how the proposed studies connect research questions to [experimental outcomes](docs/07-evaluation/research-methodology.md#research-traceability), [benchmark candidates](docs/07-evaluation/benchmark-selection.md) and the [statistical analysis plan](docs/07-evaluation/statistical-analysis.md).
+
 ---
 
 ## Key Repository Intelligence & Architecture Artifacts
@@ -64,4 +68,4 @@ Diagrams are authored in Mermaid (`architecture/diagrams/*.mmd`) and automatical
 | 04 | [Model Infrastructure](docs/04-model-infrastructure/README.md) | Hybrid provider access, allocation and credential boundaries | Proposed |
 | 05 | [Agent Workflow](docs/05-agent-workflow/README.md) | Logical roles, execution adapters and selective replanning | Proposed |
 | 06 | [Implementation](docs/06-implementation/README.md) | Seven proofs of concept and a 36-week planning scenario | Proposed |
-| 07 | [Evaluation](docs/07-evaluation/README.md) | Verification strategy, testing methodology, benchmarks, and evaluation results | Planned |
+| 07 | [Evaluation](docs/07-evaluation/README.md) | Research methodology, experiments, metrics and reproducibility | Proposed |

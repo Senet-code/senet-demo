@@ -21,6 +21,8 @@ Start with the confirmed product direction. Use the comparisons to assess the pr
 | [Research gap analysis](research-gap-analysis.md) | Prior work on G1–G8 and the proposed central contribution C2 |
 | [Technical feasibility](feasibility-analysis.md) | Planning constraints, feasibility gates, resource estimation and risks |
 
+[Research traceability](../07-evaluation/research-methodology.md#research-traceability) connects the candidate contributions to experiments and evidence.
+
 ## Planned Documents
 
 - **Planned:** Project Charter / Scope Definition (distinguishing `senet-demo` deliverables from broader platform ambitions).

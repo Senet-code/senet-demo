@@ -1,0 +1,15 @@
+---
+title: Proposed · evaluation framework
+---
+flowchart TB
+    I["Frozen task, snapshot and treatment"]
+    X["Isolated agent execution"]
+    V["Independent evaluator<br/>acceptance and regression checks"]
+    U["Resource and decision records"]
+    M["Outcomes with denominators<br/>failures and missing values"]
+    R["Statistical contrasts<br/>and quality–resource trade-offs"]
+    I --> X -->|"Artifact only"| V
+    X --> U
+    V --> M
+    U --> M --> R
+    %% Iteration 3.8 PR C · Research proposal

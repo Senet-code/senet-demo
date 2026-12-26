@@ -4,27 +4,36 @@ title: 07. Evaluation
 
 # 07. Evaluation
 
-**Section Status:** Planned (**Confirmed:** no application test suite or research results)
+**Proposed · Iteration 3.8.** This section defines the candidate research methodology, benchmark portfolio and experimental protocol. **Confirmed.** The repository publishes documentation through GitHub Pages and has application test placeholders. Results and feasibility measurements depend on future implementation and evaluation.
 
-## Purpose & Scope
+## Research plan
 
-This section is reserved for testing strategy, validation procedures, CI/CD verification checks, and graduation-project or research evaluation methodology and results (`Inferred` from directory structure and [`AGENTS.md`](https://github.com/Senet-code/senet-demo/blob/main/AGENTS.md) §1, §8).
+| Document | Coverage |
+| --- | --- |
+| [Research methodology](research-methodology.md) | Design Science Research, provisional state model and traceability |
+| [Benchmark selection](benchmark-selection.md) | Official releases, candidate scoring and assessment of validity |
+| [Experimental design](experimental-design.md) | E1–E4 primary comparisons and E5–E11 optional studies |
+| [Baseline systems](baseline-systems.md) | Controlled baselines and external comparisons |
+| [Ablation studies](ablation-studies.md) | Three factors, eight candidate cells and conditional design |
+| [Evaluation metrics](evaluation-metrics.md) | Scoring, units, aggregation and missing observations |
+| [Statistical analysis](statistical-analysis.md) | Planned contrasts, uncertainty, multiplicity and non-inferiority |
+| [Experimental protocol](experimental-protocol.md) | Frozen tasks, isolation, execution, stopping and failure handling |
+| [SenetBench](senetbench.md) | Controlled scenario proposal and evaluator boundaries |
+| [Resource and budget planning](resource-and-budget-planning.md) | Pilot schedule, estimation and cost accounting |
+| [Reproducibility](reproducibility.md) | Experimental record, redaction, licensing and access |
+| [Threats to validity](threats-to-validity.md) | Mitigation and residual uncertainty |
+| [Research paper roadmap](research-paper-roadmap.md) | Manuscript outline and evidence still needed |
 
-> **Confirmed.** The [Pages workflow](https://github.com/Senet-code/senet-demo/blob/main/.github/workflows/pages.yml) validates documentation and diagrams. `tests/` contains only a placeholder. No application benchmarks have been run as part of this research mapping.
+## Planned application verification
 
-## Existing Related Artifacts
+Iteration 4 will specify the application testing and validation strategy, including unit, integration, security and end-to-end tests. These tests will verify implementation behavior and safety boundaries. The research plan evaluates scientific hypotheses with controlled comparisons and benchmarks.
 
-- [`AGENTS.md`](https://github.com/Senet-code/senet-demo/blob/main/AGENTS.md) (§8) — testing and validation rules (only report checks that were actually executed; disclose skipped or unavailable checks).
-- [Repository Inventory](../00-repository-intelligence/repository-inventory.md) (§6) — historical baseline before documentation CI.
-- [Research requirements](../02-requirements/research-requirements.md) — preliminary comparisons for PR C to develop into an evaluation protocol.
-- [Optional comparisons and future benchmarks](../02-requirements/research-requirements.md#optional-extensions-for-pr-c) — investigations for consideration, including the boundary between existing projects and greenfield evaluation.
-- [Resource estimation](../01-project-overview/feasibility-analysis.md#resource-estimation) sets out pilot measurements. The [research evaluation PoC](../06-implementation/proof-of-concept-roadmap.md#poc-07-research-evaluation) defines the proposed evidence gate.
+## Prerequisites
 
-## Planned Documents
-
-- **Planned:** Test & Validation Strategy (unit, integration, and CI verification once implementation begins).
-- **Planned:** Evaluation Criteria & Metrics (aligned with confirmed requirements and graduation-project goals).
-- **Planned:** Benchmark & Validation Results (recorded only from executed runs).
+- [Research requirements](../02-requirements/research-requirements.md) provides the questions, hypotheses and evidence requirements, including optional research comparisons.
+- [Technical feasibility](../01-project-overview/feasibility-analysis.md) and [PoC-07](../06-implementation/proof-of-concept-roadmap.md#poc-07-research-evaluation) define the resource worksheet and evidence gate.
+- [Security and trust boundaries](../03-architecture/security-and-trust-boundaries.md) governs access, tools and artifacts across all conditions.
+- [AGENTS.md](https://github.com/Senet-code/senet-demo/blob/main/AGENTS.md) governs engineering validation and reporting.
 
 ---
 

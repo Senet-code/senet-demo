@@ -1,0 +1,15 @@
+---
+title: Proposed · benchmark lifecycle
+---
+flowchart TB
+    A["Verify source, rights, release<br/>and unit of evaluation"]
+    B["Review task quality,<br/>overlap and leakage"]
+    C["Pilot isolated evaluator<br/>and estimate resource load"]
+    D{"Ready for the intended comparison?"}
+    E["Freeze independent tasks,<br/>images and score rules"]
+    U["Calibration only, defer or exclude<br/>with documented reason"]
+    F["Execute approved protocol and<br/>retain evidence and limitations"]
+    A --> B --> C --> D
+    D -->|"Yes"| E --> F
+    D -->|"No"| U
+    %% Iteration 3.8 PR C · Research proposal
