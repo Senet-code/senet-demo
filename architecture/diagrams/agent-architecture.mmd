@@ -1,0 +1,16 @@
+---
+title: Proposed · Agent architecture
+---
+flowchart TB
+    O["Senet orchestrator<br/>Scheduling, allocation and approvals"]
+    A["Analyst<br/>Revision-scoped evidence"]
+    P["Planner<br/>Tasks and prerequisites"]
+    E["Engineer<br/>Bounded change"]
+    R["Reviewer<br/>Validation and findings"]
+    X["Execution adapter and sandbox"]
+    O --> A --> P
+    P -->|"Propose plan"| O
+    O -->|"Authorize task"| E --> X
+    X -->|"Candidate artifact"| R
+    R -->|"Checks and feedback"| O
+    %% Iteration 3.8 PR B · Conceptual proposal

@@ -20,6 +20,10 @@ Start with [Senet’s product direction](docs/01-project-overview/product-positi
 Compare the [competitor evidence](docs/01-project-overview/competitor-analysis.md) and [ten-domain literature map](docs/01-project-overview/related-work.md) behind the [candidate gaps](docs/01-project-overview/research-gap-analysis.md).
 The [research questions and hypotheses](docs/02-requirements/research-requirements.md) apply within the [initial scope](docs/02-requirements/scope-and-constraints.md).
 
+## Technical feasibility and architecture
+
+Review the [feasibility assessment and risks](docs/01-project-overview/feasibility-analysis.md), the [proposed system architecture](docs/03-architecture/proposed-architecture.md) and the [proof-of-concept gates](docs/06-implementation/proof-of-concept-roadmap.md).
+
 ---
 
 ## Key Repository Intelligence & Architecture Artifacts
@@ -35,7 +39,7 @@ Start here to understand the verified state of the repository:
 
 Diagrams are authored in Mermaid (`architecture/diagrams/*.mmd`) and automatically rendered to SVG (`assets/diagrams/*.svg`) during the GitHub Pages build.
 
-#### Repository Map
+#### Repository Map at the PR A Baseline
 
 ![Repository Map](assets/diagrams/repository-map.svg)
 
@@ -56,8 +60,8 @@ Diagrams are authored in Mermaid (`architecture/diagrams/*.mmd`) and automatical
 | 00 | [Repository Intelligence](docs/00-repository-intelligence/README.md) | Inventory, map, sketch and repository gaps | Populated |
 | 01 | [Project Overview](docs/01-project-overview/README.md) | Product direction, comparisons and candidate research contributions | Populated |
 | 02 | [Requirements](docs/02-requirements/README.md) | Research questions, evidence requirements and scope boundaries | Initial research scope |
-| 03 | [Architecture](docs/03-architecture/README.md) | System architecture narratives, component boundaries, and links to ADRs/diagrams | Planned |
-| 04 | [Model Infrastructure](docs/04-model-infrastructure/README.md) | Proposed model-provider integration, routing, and credential-handling documentation | Planned |
-| 05 | [Agent Workflow](docs/05-agent-workflow/README.md) | Agent orchestration, lifecycle stages, and tool/workflow documentation | Planned |
-| 06 | [Implementation](docs/06-implementation/README.md) | Developer setup, engineering conventions, and implementation guides | Planned |
+| 03 | [Architecture](docs/03-architecture/README.md) | System layers, three graph representations, technology and security assessment | Proposed |
+| 04 | [Model Infrastructure](docs/04-model-infrastructure/README.md) | Hybrid provider access, allocation and credential boundaries | Proposed |
+| 05 | [Agent Workflow](docs/05-agent-workflow/README.md) | Logical roles, execution adapters and selective replanning | Proposed |
+| 06 | [Implementation](docs/06-implementation/README.md) | Seven proofs of concept and a 36-week planning scenario | Proposed |
 | 07 | [Evaluation](docs/07-evaluation/README.md) | Verification strategy, testing methodology, benchmarks, and evaluation results | Planned |

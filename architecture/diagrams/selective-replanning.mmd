@@ -1,0 +1,20 @@
+---
+title: Proposed · Selective replanning
+---
+flowchart TB
+    D["Detect invalidated premise"]
+    K["Find affected facts, tasks and checks"]
+    Q{"Impact bounded by evidence?"}
+    B["Broader inspection, full replan<br/>or human review"]
+    I["Invalidate stale work<br/>and justify retained results"]
+    R["Revise dependencies<br/>and reassess allocations"]
+    E["Resume authorized tasks"]
+    V["Validate changes and regressions"]
+    S["Record outcomes and refresh state"]
+    D --> K --> Q
+    Q -->|"Yes"| I --> R --> E --> V
+    Q -->|"Uncertain"| B
+    B -->|"New evidence or plan"| R
+    V -->|"Current checks pass"| S
+    V -->|"Failure or changed assumption"| D
+    %% Iteration 3.8 PR B · Conceptual proposal

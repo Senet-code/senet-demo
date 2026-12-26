@@ -1,0 +1,17 @@
+---
+title: Proposed · Hybrid model infrastructure
+---
+flowchart TB
+    U["Authorized user and project"]
+    S["Senet allocation<br/>manual or automatic"]
+    L["Model access adapter<br/>preferred LiteLLM candidate"]
+    O["Local inference<br/>Ollama candidate"]
+    C["Approved cloud inference"]
+    K["Scoped credential resolver"]
+    T["Actual model, usage and outcome"]
+    U --> S -->|"Assignment plus policy"| L
+    K -->|"Authorized credential"| L
+    L -->|"Approved local endpoint"| O
+    L -->|"Approved data and endpoint"| C
+    L -->|"Redacted evidence"| T --> S
+    %% Iteration 3.8 PR B · Conceptual proposal

@@ -16,6 +16,7 @@ A demo repository for **Senet**, a graduation-project platform intended to suppo
 | **Research direction** | **Confirmed direction, proposed capabilities** | [Start with the Project-Aware Adaptive Engineering Platform](docs/01-project-overview/product-positioning.md) and progressively extend it toward a Full Agentic Software Factory. |
 | **Application Implementation** | **Confirmed (Not Yet Started)** | `src/` and `tests/` contain only placeholders. The [Pages workflow](.github/workflows/pages.yml) builds documentation. There is no application manifest, test suite or runtime. |
 | **Platform & Model Integrations** | **Proposed (Not Implemented)** | Agentic SDLC automation and model integrations (direct provider APIs, LiteLLM, OmniRoute, Ollama, user-provided API keys, adaptive routing) described in [`AGENTS.md`](AGENTS.md) are project intentions, not implemented features. |
+| **Technical feasibility** | **Conditional** | The [feasibility assessment](docs/01-project-overview/feasibility-analysis.md) identifies resource measurements and proof-of-concept gates for the [proposed architecture](docs/03-architecture/proposed-architecture.md). |
 
 ---
 
@@ -28,10 +29,10 @@ All technical documentation is organized into eight numbered sections under `doc
 | **00. Repository Intelligence** | [Repository Intelligence](docs/00-repository-intelligence/README.md) | Baselines and [repository gap analysis](docs/00-repository-intelligence/gap-analysis.md) |
 | **01. Project Overview** | [Project Overview](docs/01-project-overview/README.md) | Positioning, capabilities, comparisons and [candidate research gaps](docs/01-project-overview/research-gap-analysis.md) |
 | **02. Requirements** | [Requirements](docs/02-requirements/README.md) | Scope, constraints and [preliminary hypotheses](docs/02-requirements/research-requirements.md) |
-| **03. Architecture** | [Architecture](docs/03-architecture/README.md) | Planned (Index only) |
-| **04. Model Infrastructure** | [Model Infrastructure](docs/04-model-infrastructure/README.md) | Planned (Index only) |
-| **05. Agent Workflow** | [Agent Workflow](docs/05-agent-workflow/README.md) | Planned (Index only) |
-| **06. Implementation** | [Implementation](docs/06-implementation/README.md) | Planned (Index only) |
+| **03. Architecture** | [Architecture](docs/03-architecture/README.md) | Proposed layers, graphs, technology assessment and security |
+| **04. Model Infrastructure** | [Model Infrastructure](docs/04-model-infrastructure/README.md) | Proposed hybrid access and adaptive allocation |
+| **05. Agent Workflow** | [Agent Workflow](docs/05-agent-workflow/README.md) | Proposed roles, execution and selective replanning |
+| **06. Implementation** | [Implementation](docs/06-implementation/README.md) | Proposed proofs of concept and roadmap |
 | **07. Evaluation** | [Evaluation](docs/07-evaluation/README.md) | Planned (Index only) |
 
 ---
@@ -39,8 +40,9 @@ All technical documentation is organized into eight numbered sections under `doc
 ## Architecture Diagrams & Decision Records
 
 - **Canonical Mermaid Sources (`architecture/diagrams/`):**
-  - [Repository Map (`architecture/diagrams/repository-map.mmd`)](architecture/diagrams/repository-map.mmd) — actual repository structure and artifact relationships.
+  - [Repository Map (`architecture/diagrams/repository-map.mmd`)](architecture/diagrams/repository-map.mmd) — repository layout at the PR A baseline.
   - [Agent Workflow (`architecture/diagrams/agent-workflow.mmd`)](architecture/diagrams/agent-workflow.mmd) — eight-stage engineering lifecycle documented in [`AGENTS.md`](AGENTS.md) §6.
+  - [Proposed architecture and planning diagrams](docs/03-architecture/README.md) — rendered figures are embedded where each proposal is described.
 - **Rendered Diagrams (GitHub Pages):** View rendered SVGs visually in the [Documentation Portal](https://senet-code.github.io/senet-demo/).
 - **Architecture Decision Records (`architecture/decisions/`):**
   - Reserved for durable ADRs per [`AGENTS.md`](AGENTS.md) §5 (currently empty; no ADRs have been recorded yet).

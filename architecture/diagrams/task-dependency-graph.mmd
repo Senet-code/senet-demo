@@ -1,0 +1,14 @@
+---
+title: Proposed · Task Dependency Graph
+---
+flowchart TB
+    A["Identify requirements<br/>and pin revision"]
+    B["Update bounded component"]
+    C["Independent documentation task"]
+    D["Validate affected behavior"]
+    E["Integration check"]
+    U["Unresolved external prerequisite"]
+    A --> B --> D --> E
+    A --> C --> E
+    U -.->|"Block until resolved"| D
+    %% Iteration 3.8 PR B · Conceptual proposal
