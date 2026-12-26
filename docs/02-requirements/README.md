@@ -4,21 +4,22 @@ title: 02. Requirements
 
 # 02. Requirements
 
-**Section Status:** Planned (**Confirmed:** no requirements documents authored yet)
+**Section Status:** Populated (initial research requirements)
 
 ## Purpose & Scope
 
-This section is reserved for formal project requirements and gap analysis (`Inferred` from directory structure and [`AGENTS.md`](https://github.com/Senet-code/senet-demo/blob/main/AGENTS.md) §3, §6), translating project goals into verifiable outcomes, constraints, acceptance criteria, and known edge cases before architecture and implementation decisions are made.
+This section translates the [candidate research gaps](../01-project-overview/research-gap-analysis.md) into questions and observable outcomes. Application specifications and experimental protocols remain open.
 
 ## Existing Documents
 
-None yet. Current open questions requiring maintainer decisions are tracked in [Repository Inventory](../00-repository-intelligence/repository-inventory.md) (§10).
+- [Scope and constraints](scope-and-constraints.md) sets the initial boundary and deferred work.
+- [Research requirements](research-requirements.md) records RQ1–RQ4, preliminary hypotheses and evidence requirements.
+- [Repository gap analysis](../00-repository-intelligence/gap-analysis.md) compares the current baseline with these targets.
 
 ## Planned Documents
 
 - **Planned:** Functional Requirements & User Workflows (defining concrete scope for `senet-demo`).
 - **Planned:** Non-Functional Requirements (security, credential handling, reliability, maintainability).
-- **Planned:** Gap Analysis (comparing confirmed repository state against accepted requirements per `AGENTS.md` §3).
 
 ---
 

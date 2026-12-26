@@ -18,7 +18,8 @@ All findings in this section separate **Confirmed** repository facts from **Prop
 | --- | --- | --- |
 | [Repository Inventory](repository-inventory.md) | Confirmed (Merged via PR `#2`) | Stage 1 baseline inventory of repository profile, remote branches, commit history, directory/file layout, stack/readiness gaps, and maintainer decisions. |
 | [Repository Map](repository-map.md) | Confirmed (Merged via PR `#3`) | Structural map of existing directories, file roles, documentation organization, GitHub workflow, artifact relationships, and missing structural components. |
-| [Codebase Sketch](codebase-sketch.md) | Confirmed (Merged via PR `#3`) | Pre-implementation codebase sketch confirming zero executable code/tests/manifests and separating conceptual Senet goals from confirmed reality. |
+| [Codebase Sketch](codebase-sketch.md) | Confirmed (Merged via PR `#3`) | Pre-implementation snapshot before Pages automation. |
+| [Repository Gap Analysis](gap-analysis.md) | Iteration 3.8 | Updates the baseline for documentation CI and compares it with proposed research capabilities. |
 
 ## Related Diagrams
 
@@ -27,7 +28,7 @@ All findings in this section separate **Confirmed** repository facts from **Prop
 
 ## Planned Future Updates
 
-- **Planned:** Incremental updates to `repository-map.md` and `codebase-sketch.md` once application code, tests, manifests, or CI workflows are introduced (`AGENTS.md` §3, §4).
+- **Planned:** Revisit the application map and sketch once source, tests or runtime boundaries exist. The rendered repository diagram tracks the current documentation layout.
 
 ---
 

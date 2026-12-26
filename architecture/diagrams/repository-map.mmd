@@ -1,15 +1,15 @@
 flowchart TD
-    %% Actual Repository Structure — Senet-code/senet-demo (verified against main @ 6766381 + Iteration 2 docs portal)
+    %% Documentation layout and build flow — Iteration 3.8
     %% No application source modules or runtime components exist.
 
     subgraph ROOT["Repository Root (/)"]
         AGENTS["AGENTS.md\n(Confirmed: Root Agent Governance Guide)"]
         README["README.md\n(Confirmed: Root Documentation Hub)"]
-        INDEX["index.md\n(Iteration 2: GitHub Pages Portal Home)"]
+        INDEX["index.md and _config.yml<br/>GitHub Pages portal"]
     end
 
     subgraph GITHUB[".github/"]
-        WF[".github/workflows/\n(.gitkeep only — Empty Placeholder)"]
+        WF[".github/workflows/pages.yml<br/>Build and verify documentation"]
     end
 
     subgraph ARCH["architecture/"]
@@ -24,13 +24,14 @@ flowchart TD
     subgraph DOCS["docs/ (Numbered Documentation Pipeline)"]
         subgraph D00["docs/00-repository-intelligence/"]
             D00_KEEP[".gitkeep"]
-            D00_IDX["README.md\n(Iteration 2: Section Index)"]
+            D00_IDX["README.md<br/>Section index"]
+            GAP["gap-analysis.md<br/>Research readiness"]
             INV["repository-inventory.md\n(Confirmed on main @ 2960a6e)"]
             MAP["repository-map.md\n(Confirmed on main @ 6766381)"]
             SKETCH["codebase-sketch.md\n(Confirmed on main @ 6766381)"]
         end
-        D01["docs/01-project-overview/\n(README.md index + .gitkeep — Planned)"]
-        D02["docs/02-requirements/\n(README.md index + .gitkeep — Planned)"]
+        D01["docs/01-project-overview/<br/>Positioning, capabilities, comparisons and research gaps"]
+        D02["docs/02-requirements/<br/>Research questions, requirements and scope"]
         D03["docs/03-architecture/\n(README.md index + .gitkeep — Planned)"]
         D04["docs/04-model-infrastructure/\n(README.md index + .gitkeep — Planned)"]
         D05["docs/05-agent-workflow/\n(README.md index + .gitkeep — Planned)"]
@@ -56,3 +57,11 @@ flowchart TD
     INV -->|"baseline reference (8d4352e)"| SKETCH
     MAP <-->|"visual companion"| DIAG_MAP
     SKETCH -.->|"confirms empty state"| CODE
+    SKETCH -->|"historical baseline"| GAP
+    D01 -->|"motivates"| D02
+    D02 -->|"targets"| GAP
+    WF -->|"runs"| RENDER["scripts/diagrams/render-diagrams.mjs"]
+    DIAG -->|"Mermaid sources"| RENDER
+    RENDER -->|"generated SVGs"| SITE["Jekyll site"]
+    INDEX --> SITE
+    DOCS --> SITE

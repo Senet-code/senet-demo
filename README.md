@@ -13,7 +13,8 @@ A demo repository for **Senet**, a graduation-project platform intended to suppo
 | Area | Status | Summary |
 | --- | --- | --- |
 | **Documentation & Governance** | **Confirmed (Active)** | Root governance ([`AGENTS.md`](AGENTS.md)), Repository Intelligence docs ([`docs/00-repository-intelligence/`](docs/00-repository-intelligence/README.md)), and baseline Mermaid diagrams ([`architecture/diagrams/`](architecture/diagrams/repository-map.mmd)) are present on `main`. |
-| **Application Implementation** | **Confirmed (Not Yet Started)** | `src/`, `tests/`, and `.github/workflows/` currently contain only `.gitkeep` placeholders. No application code, tests, dependency manifests, or build/run commands exist yet. |
+| **Research direction** | **Confirmed direction, proposed capabilities** | [Start with the Project-Aware Adaptive Engineering Platform](docs/01-project-overview/product-positioning.md) and progressively extend it toward a Full Agentic Software Factory. |
+| **Application Implementation** | **Confirmed (Not Yet Started)** | `src/` and `tests/` contain only placeholders. The [Pages workflow](.github/workflows/pages.yml) builds documentation. There is no application manifest, test suite or runtime. |
 | **Platform & Model Integrations** | **Proposed (Not Implemented)** | Agentic SDLC automation and model integrations (direct provider APIs, LiteLLM, OmniRoute, Ollama, user-provided API keys, adaptive routing) described in [`AGENTS.md`](AGENTS.md) are project intentions, not implemented features. |
 
 ---
@@ -24,9 +25,9 @@ All technical documentation is organized into eight numbered sections under `doc
 
 | Section | Index | Status |
 | --- | --- | --- |
-| **00. Repository Intelligence** | [Repository Intelligence](docs/00-repository-intelligence/README.md) | Populated (Inventory, Map, Codebase Sketch) |
-| **01. Project Overview** | [Project Overview](docs/01-project-overview/README.md) | Planned (Index only) |
-| **02. Requirements** | [Requirements](docs/02-requirements/README.md) | Planned (Index only) |
+| **00. Repository Intelligence** | [Repository Intelligence](docs/00-repository-intelligence/README.md) | Baselines and [repository gap analysis](docs/00-repository-intelligence/gap-analysis.md) |
+| **01. Project Overview** | [Project Overview](docs/01-project-overview/README.md) | Positioning, capabilities, comparisons and [candidate research gaps](docs/01-project-overview/research-gap-analysis.md) |
+| **02. Requirements** | [Requirements](docs/02-requirements/README.md) | Scope, constraints and [preliminary hypotheses](docs/02-requirements/research-requirements.md) |
 | **03. Architecture** | [Architecture](docs/03-architecture/README.md) | Planned (Index only) |
 | **04. Model Infrastructure** | [Model Infrastructure](docs/04-model-infrastructure/README.md) | Planned (Index only) |
 | **05. Agent Workflow** | [Agent Workflow](docs/05-agent-workflow/README.md) | Planned (Index only) |
