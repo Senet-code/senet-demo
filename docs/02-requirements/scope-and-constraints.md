@@ -22,7 +22,7 @@ Balance correctness, reliability, cost and latency. Count the time and resources
 
 - Complete autonomous SDLC operation, autonomous DevOps and continuous production maintenance.
 - Enterprise-scale deployment and foundation model training.
-- Complete greenfield repository automation. **NL2Repo** remains an exploratory benchmark opportunity and a future expansion target. [NL2Repo-Bench](../01-project-overview/related-work.md) starts from an empty workspace, so it cannot by itself answer the initial question about reusing existing project state.
+- Complete greenfield repository automation. [NL2Repo-Bench and NL2Repo-Pro](../01-project-overview/related-work.md#d8) remain exploratory benchmarks for future expansion. Both start from specifications, so neither alone can establish the value of reusing existing project state.
 
 ## Open decisions
 

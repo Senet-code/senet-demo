@@ -17,6 +17,7 @@ This section is reserved for testing strategy, validation procedures, CI/CD veri
 - [`AGENTS.md`](https://github.com/Senet-code/senet-demo/blob/main/AGENTS.md) (§8) — testing and validation rules (only report checks that were actually executed; disclose skipped or unavailable checks).
 - [Repository Inventory](../00-repository-intelligence/repository-inventory.md) (§6) — historical baseline before documentation CI.
 - [Research requirements](../02-requirements/research-requirements.md) — preliminary comparisons for PR C to develop into an evaluation protocol.
+- [Optional comparisons and future benchmarks](../02-requirements/research-requirements.md#optional-extensions-for-pr-c) — investigations for consideration, including the boundary between existing projects and greenfield evaluation.
 
 ## Planned Documents
 

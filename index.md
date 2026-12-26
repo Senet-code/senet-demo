@@ -17,7 +17,7 @@ This portal documents the **engineering and technical aspects of Senet** — a g
 ## Research foundation
 
 Start with [Senet’s product direction](docs/01-project-overview/product-positioning.md) and [capabilities](docs/01-project-overview/product-decomposition.md).
-Compare the [competitor evidence](docs/01-project-overview/competitor-analysis.md) and [related work](docs/01-project-overview/related-work.md) behind the [candidate gaps](docs/01-project-overview/research-gap-analysis.md).
+Compare the [competitor evidence](docs/01-project-overview/competitor-analysis.md) and [ten-domain literature map](docs/01-project-overview/related-work.md) behind the [candidate gaps](docs/01-project-overview/research-gap-analysis.md).
 The [research questions and hypotheses](docs/02-requirements/research-requirements.md) apply within the [initial scope](docs/02-requirements/scope-and-constraints.md).
 
 ---

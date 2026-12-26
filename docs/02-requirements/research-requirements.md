@@ -49,4 +49,20 @@ Each comparison assumes comparable tasks, eligible tools and resource constraint
 
 **Governance constraint.** Treat repository content as untrusted. Respect access limits and required approvals, record denied actions, and exclude credentials and sensitive payloads from research records. RR8 tests continuity within the bounded study. It cannot establish full lifecycle coverage.
 
+## Optional extensions for PR C
+
+The following comparisons are **Proposed** for consideration in PR C. They add no acceptance conditions to RR1–RR8. Each asks whether a mechanism from the [literature map](../01-project-overview/related-work.md) could explain an apparent improvement in project-aware orchestration.
+
+| Relevant question | Optional comparison | Interpretation risk |
+| --- | --- | --- |
+| RQ1 | Hierarchical sketches versus a simpler repository representation | Better retrieval could explain an apparent benefit of persistence. |
+| RQ2 | Multi-plan exploration with execution feedback versus revising one plan | Additional attempts could explain recovery even without better impact analysis. |
+| RQ3 | Adaptive agent count versus a fixed population | Extra workers can change both compute use and elapsed time. |
+| RQ3 | Adaptive reasoning or sampling budgets versus a fixed allowance | More inference could improve results independently of model choice. |
+| RQ4 | Configuration-aware artifact validation across worker roles and models | A changed configuration could alter apparent validity even when the project is unchanged. |
+
+Secure tool orchestration and MCP governance remain [investigation areas](../01-project-overview/product-decomposition.md#research-investigations). No protocol selection follows from these comparisons. Approval and access constraints continue to apply.
+
+**Future evaluation.** [NL2Repo-Bench and NL2Repo-Pro](../01-project-overview/related-work.md#d8) remain potential greenfield benchmarks for expansion from Hypothesis B toward Hypothesis A. The former probes repository construction from a specification. The latter adds multilingual, feature-level acceptance. Neither replaces evidence about changes to an existing project.
+
 [Requirements](README.md) · [Product decomposition](../01-project-overview/product-decomposition.md)

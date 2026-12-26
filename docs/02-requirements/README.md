@@ -14,6 +14,7 @@ This section translates the [candidate research gaps](../01-project-overview/res
 
 - [Scope and constraints](scope-and-constraints.md) sets the initial boundary and deferred work.
 - [Research requirements](research-requirements.md) records RQ1–RQ4, preliminary hypotheses and evidence requirements.
+- [Optional research extensions](research-requirements.md#optional-extensions-for-pr-c) cover comparisons for PR C and future greenfield benchmarks outside the initial scope.
 - [Repository gap analysis](../00-repository-intelligence/gap-analysis.md) compares the current baseline with these targets.
 
 ## Planned Documents

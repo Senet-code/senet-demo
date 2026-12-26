@@ -15,10 +15,10 @@ Start with the confirmed product direction. Use the comparisons to assess the pr
 | Document | Purpose |
 | --- | --- |
 | [Product positioning](product-positioning.md) | Approved direction and provisional research title |
-| [Product decomposition](product-decomposition.md) | Proposed core, support and expansion capabilities |
+| [Product decomposition](product-decomposition.md) | Initial capabilities, expansion and six optional research investigations |
 | [Competitor analysis](competitor-analysis.md) | Primary sources and capability matrix |
-| [Related work](related-work.md) | Targeted literature map and qualitative coverage |
-| [Research gap analysis](research-gap-analysis.md) | Candidate gaps G1–G8 and contributions C1–C4 |
+| [Related work](related-work.md) | Agent engineering and agents for engineering across ten domains, with a [coverage matrix](related-work.md#qualitative-coverage-matrix) |
+| [Research gap analysis](research-gap-analysis.md) | Prior work on G1–G8 and the proposed central contribution C2 |
 
 ## Planned Documents
 
