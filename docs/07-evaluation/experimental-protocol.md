@@ -17,7 +17,7 @@ title: Experimental Protocol
 7. Randomize or counterbalance eligible arm order within task/repository blocks using recorded seeds and schedules. Keep causally dependent stages within a sequence ordered. Balance provider time windows and avoid shared caches or project state across arms.
 8. Execute with explicit stopping and record each attempt, transition, allocation, change injection, approval, artifact and observed cost. Persist starting and resulting revisions. Compare the same event schedule across eligible arms.
 9. Validate in separate evaluators with isolated acceptance and regression checks. Preflight each setup with untreated and reference behavior where permitted. Compare results at required milestones and preserve hidden evidence until access is authorized.
-10. Preserve unsuccessful and missing runs, record failure categories and approved deviations. Repeat per the frozen schedule. Keep restart and retry identities linked and counted.
+10. Preserve every assignment and attempt. Record observed failures, operational stops, missing outcomes and evaluator defects separately. Apply frozen adjudication rules and report any resulting denominator changes. Repeat per the frozen schedule and keep restart and retry identities linked and counted.
 11. Analyze according to the approved procedure. Report results with lineage, denominators, uncertainty, threats, deviations and resource usage. Keep case studies, exploratory findings and confirmatory contrasts identifiable.
 
 ## Stops, retries and failures
@@ -26,12 +26,13 @@ Stop a run when applicable acceptance and regression checks conclude, declared b
 
 | Class | Examples and handling |
 | --- | --- |
-| Agent or system outcome | Failed check, incorrect edit, plan failure, resource stop or authorization blocker. Retain in effectiveness and efficiency accounting according to its observed status. |
+| Observed failure | A valid evaluator verdict establishes an unsatisfied acceptance or regression obligation. Retain the outcome and actual attempts in the assigned-task accounting. |
+| Operational stop | A recorded terminal timeout, exhausted budget or authorization blocker without verified completion. Count as a known non-success while preserving the stop reason. |
 | Infrastructure or provider incident | Source service outage or invalid sandbox startup. Preserve reason and attempted usage. Rerun only under the approved policy and report sensitivity. |
 | Evaluator or dataset defect | Missing required test, scoring ambiguity or broken pinned harness. Use a prespecified adjudication process with reviewers blinded to treatment where possible. Keep disputed cases and report coverage. |
 | Missing observation | Lost telemetry or unavailable verdict. Mark the field and why. Distinguish unresolved outcome from observed failure. |
-| Governance stop | Policy denial, leaked evidence or unexpected data access. Keep the blocked result and quarantine sensitive artifacts. Follow the scope and data controls before resuming. |
+| Governance stop | An operational stop involving policy denial, leaked evidence or unexpected data access. Keep the blocked result and quarantine sensitive artifacts. Follow the scope and data controls before resuming. |
 
-Freeze comparative baselines, primary endpoints, family of tests, sample limits and stopping conditions before confirmation. Record benchmark overlap and keep confirmatory evaluation independent of policy tuning. See [reproducibility](reproducibility.md) and [threats to validity](threats-to-validity.md).
+Freeze comparative baselines, primary endpoints, family of tests, sample limits, adjudication rules and stopping conditions before confirmation. Record benchmark overlap and keep confirmatory evaluation independent of policy tuning. Report assigned-task success, observed-case results and unresolved-outcome sensitivity using the [outcome rules](evaluation-metrics.md#assigned-task-outcomes). See [reproducibility](reproducibility.md) and [threats to validity](threats-to-validity.md).
 
 [Evaluation](README.md)

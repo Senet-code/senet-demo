@@ -57,8 +57,8 @@ Abbreviations in the table refer to the [candidate gaps and contributions](../01
 
 | Gaps and contributions | Questions and requirements | Mechanism and PoC | Candidate contrast and task source | Primary and secondary evidence |
 | --- | --- | --- | --- | --- |
-| G1, G7 · C1 | RQ1 · RR1, RR7 | Graph G1 retrieval and revision-aware fact reuse · PoC-01, PoC-04 | E1 · Cfg-100 vs Cfg-000 on related SenetBench tasks and eligible FeatureLoop prefixes | Correct completion · retrieval precision/recall, context tokens, refresh time and cost |
-| G2, G4 · C2, C3 | RQ2 · RR2, RR4 | Graph G2 dependencies and selective invalidation · PoC-05, PoC-06 | E2 · Cfg-101 vs Cfg-100 under controlled SenetBench changes and eligible SWE-Shift cases | Redundant recovery work with correctness preserved · recovery, missed impact, false invalidation, regressions and cost |
+| G1, G7 · C1 | RQ1 · RR1, RR7 | Graph G1 retrieval and revision-aware fact reuse · PoC-01, PoC-04 | E1 · Cfg-100 vs Cfg-000 on related SenetBench tasks and eligible FeatureLoop prefixes | Verified success over assigned tasks · retrieval precision/recall, context tokens, refresh time and cost |
+| G2, G4 · C2, C3 | RQ2 · RR2, RR4 | Graph G2 dependencies and selective invalidation · PoC-05, PoC-06 | E2 · Cfg-101 vs Cfg-100 under controlled SenetBench changes and eligible SWE-Shift cases | Verified recovery over assigned events and gated redundant-work contrast · missed impact, false invalidation, regressions and cost |
 | G3, G5 · C2, C4 | RQ3 · RR3, RR5 | Graph G2 assignment and Graph G3 execution and usage receipts · PoC-02, PoC-03, PoC-05 | E3 · Cfg-110 vs Cfg-100 plus fixed and task-only comparators · same eligible SWE-bench Pro public or SenetBench tasks | Cost or compute per success within correctness and reliability bounds · latency, actual identities, retries and escalations |
 | G6–G8 · C1–C4 | RQ4 · RR6–RR8 | Cross-graph feedback, cumulative checks and trace evidence · PoC-04–PoC-07 | E4 · Cfg-111 vs frozen strongest partial and Cfg-000 · SWE-Milestone, FeatureLoop or SenetBench sequences | Sustained milestone success · cumulative costs, regressions and requirements preserved |
 

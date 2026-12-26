@@ -24,6 +24,10 @@ title: 07. Evaluation
 | [Threats to validity](threats-to-validity.md) | Mitigation and residual uncertainty |
 | [Research paper roadmap](research-paper-roadmap.md) | Manuscript outline and evidence still needed |
 
+## Planned application verification
+
+Iteration 4 will specify the application testing and validation strategy, including unit, integration, security and end-to-end tests. These tests will verify implementation behavior and safety boundaries. The research plan evaluates scientific hypotheses with controlled comparisons and benchmarks.
+
 ## Prerequisites
 
 - [Research requirements](../02-requirements/research-requirements.md) provides the questions, hypotheses and evidence requirements, including optional research comparisons.
