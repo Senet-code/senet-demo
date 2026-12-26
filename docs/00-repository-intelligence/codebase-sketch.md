@@ -4,6 +4,8 @@ title: Codebase Sketch
 
 # Codebase Sketch — `Senet-code/senet-demo`
 
+> **Historical snapshot.** The executable tooling and workflow findings below predate the Pages build. See the [updated repository gap analysis](gap-analysis.md) for Iteration 3.8.
+
 **Document Status:** Confirmed pre-implementation sketch (Iteration 1, Stage 2: Codebase Sketching; synchronized in Iteration 2)  
 **Verified Against `main` Commit:** `676638100fe1aa744dd9b765250292575a71576dd433e3185bb1a1f2daf7ea8a`  
 **Prior Baseline Reference:** `docs/00-repository-intelligence/repository-inventory.md` (baseline `8d4352e`, merged via PR `#2` at `2960a6e`)  

@@ -12,7 +12,13 @@ This portal documents the **engineering and technical aspects of Senet** — a g
 - **Repository README:** [Senet-code/senet-demo#readme](https://github.com/Senet-code/senet-demo#readme)
 - **Engineering Governance (`AGENTS.md`):** [AGENTS.md on GitHub](https://github.com/Senet-code/senet-demo/blob/main/AGENTS.md)
 
-> **Current Status (`Confirmed`):** This repository currently contains engineering governance, repository intelligence documentation, and structural/lifecycle Mermaid diagrams. Application code (`src/`), tests (`tests/`), dependency manifests, and CI workflows (`.github/workflows/`) have **not yet been implemented**. Capabilities described in `AGENTS.md` as project goals remain **Proposed** until backed by implementation and verification.
+> **Confirmed.** The repository contains governance, research documentation and Pages automation. Application source and tests remain placeholders. Product capabilities and research contributions are **Proposed**.
+
+## Research foundation
+
+Start with [Senet’s product direction](docs/01-project-overview/product-positioning.md) and [capabilities](docs/01-project-overview/product-decomposition.md).
+Compare the [competitor evidence](docs/01-project-overview/competitor-analysis.md) and [ten-domain literature map](docs/01-project-overview/related-work.md) behind the [candidate gaps](docs/01-project-overview/research-gap-analysis.md).
+The [research questions and hypotheses](docs/02-requirements/research-requirements.md) apply within the [initial scope](docs/02-requirements/scope-and-constraints.md).
 
 ---
 
@@ -21,8 +27,9 @@ This portal documents the **engineering and technical aspects of Senet** — a g
 Start here to understand the verified state of the repository:
 
 - [Repository Inventory](docs/00-repository-intelligence/repository-inventory.md) — Stage 1 baseline inventory of repository files, Git history, readiness, and open maintainer decisions.
-- [Repository Map](docs/00-repository-intelligence/repository-map.md) — Confirmed structural map of directories, files, governance, and missing components.
+- [Repository Map](docs/00-repository-intelligence/repository-map.md) — Historical structural baseline.
 - [Codebase Sketch](docs/00-repository-intelligence/codebase-sketch.md) — Confirmed pre-implementation status and clearly separated conceptual overview.
+- [Repository Gap Analysis](docs/00-repository-intelligence/gap-analysis.md) — Updated baseline and evidence needed for research.
 
 ### Architecture Diagrams
 
@@ -46,9 +53,9 @@ Diagrams are authored in Mermaid (`architecture/diagrams/*.mmd`) and automatical
 
 | # | Section | Description | Status |
 | --- | --- | --- | --- |
-| 00 | [Repository Intelligence](docs/00-repository-intelligence/README.md) | Discovery inventory, structural map, and pre-implementation codebase sketch | Populated |
-| 01 | [Project Overview](docs/01-project-overview/README.md) | Project vision, demo scope, goals, and stakeholder context | Planned |
-| 02 | [Requirements](docs/02-requirements/README.md) | Functional and non-functional requirements, constraints, and acceptance criteria | Planned |
+| 00 | [Repository Intelligence](docs/00-repository-intelligence/README.md) | Inventory, map, sketch and repository gaps | Populated |
+| 01 | [Project Overview](docs/01-project-overview/README.md) | Product direction, comparisons and candidate research contributions | Populated |
+| 02 | [Requirements](docs/02-requirements/README.md) | Research questions, evidence requirements and scope boundaries | Initial research scope |
 | 03 | [Architecture](docs/03-architecture/README.md) | System architecture narratives, component boundaries, and links to ADRs/diagrams | Planned |
 | 04 | [Model Infrastructure](docs/04-model-infrastructure/README.md) | Proposed model-provider integration, routing, and credential-handling documentation | Planned |
 | 05 | [Agent Workflow](docs/05-agent-workflow/README.md) | Agent orchestration, lifecycle stages, and tool/workflow documentation | Planned |

@@ -4,19 +4,21 @@ title: 01. Project Overview
 
 # 01. Project Overview
 
-**Section Status:** Planned (**Confirmed:** no overview documents authored yet)
+**Section Status:** Populated (Iteration 3.8 research foundation)
 
 ## Purpose & Scope
 
-This section is reserved for authoritative project-level context (`Inferred` from directory structure and [`AGENTS.md`](https://github.com/Senet-code/senet-demo/blob/main/AGENTS.md) §1), including:
-
-- Clarification of `senet-demo` scope versus broader Senet graduation-project, research, and potential startup context.
-- High-level problem statement, target users, and explicit non-goals.
-- Milestone boundaries and deliverable definitions.
+Start with the confirmed product direction. Use the comparisons to assess the proposed research contribution against prior work. The [repository gap analysis](../00-repository-intelligence/gap-analysis.md) separates these aims from current implementation.
 
 ## Existing Documents
 
-None yet. See [`AGENTS.md`](https://github.com/Senet-code/senet-demo/blob/main/AGENTS.md) §1 and [`README.md`](https://github.com/Senet-code/senet-demo#readme) for current high-level project context, and [Repository Inventory](../00-repository-intelligence/repository-inventory.md) (§10) for open scope questions awaiting maintainer decisions.
+| Document | Purpose |
+| --- | --- |
+| [Product positioning](product-positioning.md) | Approved direction and provisional research title |
+| [Product decomposition](product-decomposition.md) | Initial capabilities, expansion and six optional research investigations |
+| [Competitor analysis](competitor-analysis.md) | Primary sources and capability matrix |
+| [Related work](related-work.md) | Agent engineering and agents for engineering across ten domains, with a [coverage matrix](related-work.md#qualitative-coverage-matrix) |
+| [Research gap analysis](research-gap-analysis.md) | Prior work on G1–G8 and the proposed central contribution C2 |
 
 ## Planned Documents
 

@@ -4,18 +4,20 @@ title: 07. Evaluation
 
 # 07. Evaluation
 
-**Section Status:** Planned (**Confirmed:** no test suites, CI workflows, or evaluation artifacts exist yet)
+**Section Status:** Planned (**Confirmed:** no application test suite or research results)
 
 ## Purpose & Scope
 
 This section is reserved for testing strategy, validation procedures, CI/CD verification checks, and graduation-project or research evaluation methodology and results (`Inferred` from directory structure and [`AGENTS.md`](https://github.com/Senet-code/senet-demo/blob/main/AGENTS.md) §1, §8).
 
-> **Current State (`Confirmed`):** `tests/` and `.github/workflows/` contain only `.gitkeep` placeholders. No automated test runners, linters, type-checkers, or benchmarks exist yet.
+> **Confirmed.** The [Pages workflow](https://github.com/Senet-code/senet-demo/blob/main/.github/workflows/pages.yml) validates documentation and diagrams. `tests/` contains only a placeholder. No application benchmarks have been run as part of this research mapping.
 
 ## Existing Related Artifacts
 
 - [`AGENTS.md`](https://github.com/Senet-code/senet-demo/blob/main/AGENTS.md) (§8) — testing and validation rules (only report checks that were actually executed; disclose skipped or unavailable checks).
-- [Repository Inventory](../00-repository-intelligence/repository-inventory.md) (§6) — confirms test and CI infrastructure are currently unavailable.
+- [Repository Inventory](../00-repository-intelligence/repository-inventory.md) (§6) — historical baseline before documentation CI.
+- [Research requirements](../02-requirements/research-requirements.md) — preliminary comparisons for PR C to develop into an evaluation protocol.
+- [Optional comparisons and future benchmarks](../02-requirements/research-requirements.md#optional-extensions-for-pr-c) — investigations for consideration, including the boundary between existing projects and greenfield evaluation.
 
 ## Planned Documents
 
