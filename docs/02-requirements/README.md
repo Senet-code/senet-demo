@@ -17,6 +17,7 @@ This section translates the [candidate research gaps](../01-project-overview/res
 - [Optional research extensions](research-requirements.md#optional-extensions-for-pr-c) cover comparisons for PR C and future greenfield benchmarks outside the initial scope.
 - [Repository gap analysis](../00-repository-intelligence/gap-analysis.md) compares the current baseline with these targets.
 - [Proposed architecture](../03-architecture/proposed-architecture.md#minimum-viable-research-platform) maps the minimum research platform to RR1–RR8 and C1–C4.
+- [Research traceability](../07-evaluation/research-methodology.md#research-traceability) maps the existing requirements and hypotheses to proposed evaluations.
 
 ## Planned Documents
 

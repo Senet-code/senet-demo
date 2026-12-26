@@ -14,6 +14,7 @@ title: 06. Implementation
 | [Development roadmap](development-roadmap.md) | Provisional 36-week plan and milestone reviews |
 
 Use the [feasibility assessment](../01-project-overview/feasibility-analysis.md) to review resource estimates, unknowns and risks.
+The [experimental protocol](../07-evaluation/experimental-protocol.md) follows the PoC gates, and the [resource plan](../07-evaluation/resource-and-budget-planning.md) describes how pilots inform confirmatory study size.
 
 ---
 

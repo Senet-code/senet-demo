@@ -1,0 +1,15 @@
+---
+title: Proposed · ablation design
+---
+flowchart TB
+    P["Pilot P, A and R switches"]
+    Q{"Eight interpretable cells?"}
+    F["Full 2³ design<br/>Cfg-000 through Cfg-111"]
+    N["Nested design<br/>Persistence contrast plus eligible A/R contrasts"]
+    M["Estimate applicable effects<br/>and interactions"]
+    S["Freeze approved cells and contrasts"]
+    P --> Q
+    Q -->|"Yes"| F --> S
+    Q -->|"No"| N --> S
+    S --> M
+    %% Iteration 3.8 PR C · Research proposal

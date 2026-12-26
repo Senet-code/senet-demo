@@ -33,7 +33,7 @@ All technical documentation is organized into eight numbered sections under `doc
 | **04. Model Infrastructure** | [Model Infrastructure](docs/04-model-infrastructure/README.md) | Proposed hybrid access and adaptive allocation |
 | **05. Agent Workflow** | [Agent Workflow](docs/05-agent-workflow/README.md) | Proposed roles, execution and selective replanning |
 | **06. Implementation** | [Implementation](docs/06-implementation/README.md) | Proposed proofs of concept and roadmap |
-| **07. Evaluation** | [Evaluation](docs/07-evaluation/README.md) | Planned (Index only) |
+| **07. Evaluation** | [Evaluation](docs/07-evaluation/README.md) | Proposed methodology, benchmarks, statistics and artifact requirements |
 
 ---
 
