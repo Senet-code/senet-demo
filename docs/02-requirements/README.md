@@ -4,17 +4,18 @@ title: 02. Requirements
 
 # 02. Requirements
 
-**Section Status:** Initial research requirements and proposed Iteration 4 V0.1 scope and functional requirements.
+**Section Status:** Initial research requirements and proposed Iteration 4 V0.1 scope, functional and non-functional requirements.
 
 ## Purpose & Scope
 
-This section translates the [candidate research gaps](../01-project-overview/research-gap-analysis.md) into questions and observable outcomes. The V0.1 scope and functional requirements describe the proposed product; non-functional specifications, detailed acceptance and runtime evidence remain open.
+This section translates the [candidate research gaps](../01-project-overview/research-gap-analysis.md) into questions and observable outcomes. The V0.1 scope and functional requirements describe the proposed product; non-functional requirements establish quality gates, measurements and pilot-defined targets. Detailed acceptance, security, integration and runtime evidence remain open.
 
 ## Existing Documents
 
 - [Scope and constraints](scope-and-constraints.md) sets the initial boundary and deferred work.
 - [V0.1 prototype scope](prototype-scope.md) describes the proposed product boundaries and milestones.
 - [V0.1 functional requirements](functional-requirements.md) defines FR-01–FR-47 with proposed acceptance conditions and research traceability.
+- [V0.1 non-functional requirements](non-functional-requirements.md) defines 39 quality requirements with acceptance conditions, FR traceability and a pilot target register.
 - [Research requirements](research-requirements.md) records RQ1–RQ4, preliminary hypotheses and evidence requirements.
 - [Optional research extensions](research-requirements.md#optional-extensions-for-pr-c) cover comparisons for PR C and future greenfield benchmarks outside the initial scope.
 - [Repository gap analysis](../00-repository-intelligence/gap-analysis.md) compares the current baseline with these targets.
@@ -23,7 +24,6 @@ This section translates the [candidate research gaps](../01-project-overview/res
 
 ## Planned Documents
 
-- **Planned:** Non-functional requirements (reliability, performance, maintainability and usability).
 - **Planned:** Security, integration, evaluation and detailed acceptance requirements.
 
 ---
