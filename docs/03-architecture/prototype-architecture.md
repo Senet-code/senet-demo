@@ -6,6 +6,8 @@ title: V0.1 Prototype Architecture
 
 **Proposed · Iteration 4.1.1.** Senet V0.1 is a bounded engineering integration prototype for an existing repository. Hermes is the user-facing intelligence layer; Kandev is its engineering orchestration backbone (a separate service controlled through authorized interfaces, not embedded in Hermes). Antigravity is the first implementation worker. OpenRouter initially serves Hermes, SigNoz receives available redacted operational signals, Coolify manages approved deployment, and GitHub is the source-control authority.
 
+**Scope update · Iteration 4.1.2–4.1.3.** This PR D document describes the initial integration slice; the [expanded V0.1 scope](../02-requirements/prototype-scope.md) and [functional requirements](../02-requirements/functional-requirements.md) add local Git, multi-project isolation, hybrid inference and an initial Senet-owned project knowledge graph. Later detailed design and compatibility/validation coverage must reconcile these additions; existing integration contracts and TC-01–TC-12 retain their prior status. No runtime claim follows from the scope update.
+
 ![Proposed V0.1 prototype architecture](../../assets/diagrams/prototype-architecture.svg)
 
 [Canonical Mermaid source](https://github.com/Senet-code/senet-demo/blob/main/architecture/diagrams/prototype-architecture.mmd) · [Compatibility assessment](technology-compatibility.md)
