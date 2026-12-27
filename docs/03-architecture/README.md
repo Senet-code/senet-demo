@@ -11,6 +11,8 @@ title: 03. Architecture
 | Document | Coverage |
 | --- | --- |
 | [Proposed architecture](proposed-architecture.md) | Layers, replaceable boundaries and traceability to RR1–RR8 and C1–C4 |
+| [V0.1 prototype architecture](prototype-architecture.md) | Iteration 4.1.1 integration slice, state ownership and trust boundaries |
+| [V0.1 technology compatibility](technology-compatibility.md) | Upstream paths, licensing, risks, deployment feasibility and validation gates |
 | [Project graph architecture](project-graph-architecture.md) | Project knowledge, dependency plans and execution state |
 | [Technology assessment](technology-assessment.md) | Build versus reuse, alternatives, licensing and verification |
 | [Security and trust boundaries](security-and-trust-boundaries.md) | Proposed permissions, isolation, credential handling and tool governance |

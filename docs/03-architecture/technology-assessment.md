@@ -6,6 +6,10 @@ title: Technology Assessment
 
 **Confirmed** capabilities here refer to upstream sources. **Proposed** preferences describe Senet’s intended responsibilities. **Inferred** trade-offs guide the PoCs. **Unknown** items include version compatibility, terms for the chosen distribution, operational cost and security under the actual configuration. No application manifest or accepted ADR exists at the baseline.
 
+## Iteration 4.1.1 integration slice
+
+The proposed V0.1 integration slice evaluates Hermes Agent for user communication and memory, Kandev as engineering backbone, Antigravity for implementation, OpenRouter for Hermes model access, SigNoz for observability and Coolify for deployment. The research candidates below retain their existing status. Runtime compatibility and adoption remain open. See [V0.1 compatibility](technology-compatibility.md), [prototype architecture](prototype-architecture.md) and [validation plan](../06-implementation/prototype-validation-plan.md).
+
 ## What Senet would build
 
 | Research mechanism | Responsibility and evidence |
