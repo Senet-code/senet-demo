@@ -11,6 +11,7 @@ title: 06. Implementation
 | Document | Coverage |
 | --- | --- |
 | [Proof of concept roadmap](proof-of-concept-roadmap.md) | Seven reusable proofs, dependencies and observable gates |
+| [V0.1 prototype validation plan](prototype-validation-plan.md) | Iteration 4.1.1 integration and security tests, evidence and exit gates |
 | [Development roadmap](development-roadmap.md) | Provisional 36-week plan and milestone reviews |
 
 Use the [feasibility assessment](../01-project-overview/feasibility-analysis.md) to review resource estimates, unknowns and risks.

@@ -1,0 +1,66 @@
+---
+title: V0.1 Technology Compatibility and Feasibility
+---
+
+# V0.1 Technology Compatibility and Feasibility
+
+**Proposed · Iteration 4.1.1.** The V0.1 design under review uses Hermes for user interaction, Kandev as the engineering backbone, Antigravity for implementation, SigNoz for observability, Coolify for deployment and OpenRouter for Hermes model access. The initial prototype targets an existing authorized repository under Hypothesis B. The [Iteration 3 closure](../00-repository-intelligence/iteration-3-closure.md) is merged. Candidate adoption remains subject to review and evidence.
+
+**Verdict: conditionally feasible; runtime evidence pending.** Upstream documentation establishes candidate integration paths, not compatibility of selected releases or fitness for Senet. No application code, dependency lock, live integration, performance result or experiment accompanies this PR. Exact versions must be pinned and tested before adoption.
+
+## Technology inventory
+
+| Component and upstream evidence | V0.1 responsibility | Terms and limits |
+| --- | --- | --- |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) · [MCP](https://hermesagent.com/docs/user-guide/features/mcp), [memory](https://hermesagent.com/docs/user-guide/features/memory), [sessions](https://hermesagent.com/docs/user-guide/sessions) | User-facing communication, requirements clarification, curated preferences and session history, with proposed delegation to Kandev | [MIT upstream license](https://github.com/NousResearch/hermes-agent/blob/main/LICENSE). Review dependency and inference terms separately. Treat agent-managed memory as preference and session context. Verify isolation through separately authorized identities and homes. |
+| [Kandev](https://github.com/kdlbs/kandev) · [external MCP](https://kandev.ai/docs/automation-and-mcp), [agents](https://kandev.ai/docs/agents-and-profiles), [authentication](https://kandev.ai/docs/authentication) | Engineering task and workflow control plane, agent profiles, workspaces, review and execution coordination | [AGPL-3.0 license](https://github.com/kdlbs/kandev/blob/main/LICENSE). Prefer a separate upstream service for replaceability. Review the selected distribution, any modifications and the network service model for applicable source and notice obligations. Service separation alone does not settle licensing. External MCP coverage is version-dependent. |
+| [Google Antigravity](https://antigravity.google/docs/getting-started/?app=antigravity&tab=cli) · [authentication](https://antigravity.google/docs/install/?tab=cli) · [terms](https://antigravity.google/terms/) | First engineering worker candidate for repository understanding, implementation, debugging and test execution | Proprietary service. Google's terms describe supported ACP and headless interaction with the unmodified harness and restrict use of Antigravity credentials outside the official runtime. Verify the terms, account entitlement, data handling, quotas and rights for the selected runtime before using it. Its native model access is separate from Hermes model access. |
+| [OpenRouter](https://openrouter.ai/docs/quickstart) · [terms](https://openrouter.ai/terms), [provider routing](https://openrouter.ai/docs/guides/routing/provider-selection), [provider privacy](https://openrouter.ai/docs/guides/privacy/provider-logging) | Initially Hermes inference access; routing within the permitted provider/model set | Hosted service; usage, provider terms and data retention vary. No assumption that Antigravity can use OpenRouter. |
+| [SigNoz](https://github.com/SigNoz/signoz) · [license](https://github.com/SigNoz/signoz/blob/main/LICENSE), [Docker install](https://signoz.io/docs/install/docker/) | Consume redacted OpenTelemetry logs, metrics and traces; aid operational diagnosis | MIT for community code excluding separately licensed enterprise and third-party portions. Select community features and a supported release; ingestion does not create instrumentation. |
+| [Coolify](https://github.com/coollabsio/coolify) · [license](https://github.com/coollabsio/coolify/blob/main/LICENSE), [deployment webhooks](https://coolify.io/docs/core/automation/deploy-webhooks) | Manage prototype infrastructure and approved application deployments | Apache-2.0 upstream; images, extensions, hosting and external services have separate terms. An accepted deployment request is not proof of application health. |
+| [GitHub](https://docs.github.com/en/rest) | Repository authority, branches, changes, reviews and approved revision references | Service terms and each repository's license apply; credentials and repository permissions scoped separately. |
+
+## Integration compatibility
+
+**Documented** means the upstream interface is described. **Investigate** means evidence is incomplete. **Untested** applies to every Senet runtime link. Model Context Protocol (MCP) exposes tools. Agent Client Protocol (ACP) controls an agent session. See [prototype architecture](prototype-architecture.md) for ownership.
+
+| Contract | Path and evidence | Feasibility / gap | Verification |
+| --- | --- | --- | --- |
+| IC-01 | Hermes as external MCP client → Kandev external MCP, authenticated HTTP. [Hermes MCP](https://hermesagent.com/docs/user-guide/features/mcp) · [Kandev MCP](https://kandev.ai/docs/automation-and-mcp) | Both interfaces are documented. Verify transport, selected release, authenticated tool schema and workspace scope. Check whether task creation can trigger execution and which session actions are actually available. | TC-02, TC-06, TC-11 |
+| IC-02 | Kandev → Antigravity via ACP. [Kandev agent profiles and permissions](https://kandev.ai/docs/agents-and-profiles) · [Kandev Antigravity ACP requirements](https://github.com/kdlbs/kandev/blob/main/docs/specs/agents/requirements/antigravity-acp-agent.md) | Upstream describes a version-dependent integration with CLI and standalone paths. Check the actual command, platform, authentication for that path, interruption, permissions and executor isolation. This documentation does not establish a compatible release pair. | TC-03, TC-04, TC-10, TC-11 |
+| IC-03 | Hermes → OpenRouter using provider configuration. [Hermes providers](https://hermesagent.com/docs/integrations/providers) · [OpenRouter usage](https://openrouter.ai/docs/cookbook/administration/usage-accounting) | Provider configuration and usage records are documented. Verify actual provider and model, tool calling, usage, cost, failure and privacy. Missing usage remains unknown. If required identity or routing restrictions cannot be verified, block the affected path. | TC-01, TC-07, TC-10 |
+| IC-04 | Kandev and worker → authorized Git workspace / GitHub. [Kandev docs](https://kandev.ai/docs/) | Documented workspace and review features; worktrees alone are not a security sandbox. Verify restricted execution, immutable starting revision, review and branch protection. | TC-04, TC-05, TC-11 |
+| IC-05 | Approved GitHub revision → Coolify, controlled release trigger. [GitHub deploy](https://coolify.io/docs/applications/sources/github/auto-deploy) · [webhooks](https://coolify.io/docs/core/automation/deploy-webhooks) | Deployment triggers are documented. Disable auto-deploy for this slice. Verify the staging trigger can select or enforce the approved immutable revision or digest. An accepted webhook or healthy status alone does not verify artifact identity. If the trigger can only redeploy a moving branch, block it until the approved artifact can be enforced. | TC-09, TC-10, TC-11 |
+| IC-06 | Approved signals from Hermes, Kandev, worker, model access and deployment → OTel collector → SigNoz. [OTel](https://opentelemetry.io/docs/) · [SigNoz self-hosted ingestion](https://signoz.io/docs/ingestion/self-hosted/overview/) | Ingestion is documented. Instrumentation remains to be verified per service. Start with explicit coverage of boundary events and exclude raw transcripts and secrets. | TC-08, TC-11 |
+| IC-07 | Antigravity → OpenRouter | Unverified. Do not require this path for V0.1; native approved model configuration remains separate, including its costs and limits. | TC-03, TC-07 |
+
+Require Kandev authentication and TLS for the prototype. Kandev documents personal access tokens for external MCP and a different workspace-scoped external-agent token for its external-agent API. Verify effective account and workspace permissions before issuing a credential. Enforce a tool allowlist on the service side and check execution gates and auto-start behavior. The documented auto-approval behavior for some host-injected MCP permission prompts must be checked on the pinned release. Human authorization for consequential actions remains independent of tool approval. Keep configuration mutation, secrets, unrestricted shell and deployment tools outside Hermes. If the native interface cannot enforce the boundary, use a narrowly scoped policy adapter or block the integration. Reconcile task IDs before retrying a timed-out create. [Kandev authentication](https://kandev.ai/docs/authentication) · [Kandev permission behavior](https://kandev.ai/docs/agents-and-profiles)
+
+## Resources and economics
+
+- The team has approximately 3–5 developers, 6–12 months and limited funding/compute. Begin with one user, one disposable repository, one concurrent worker and one staging application.
+- [SigNoz self-host Docker prerequisites](https://signoz.io/docs/install/docker/) specify at least 4 GB allocated to Docker; [Coolify self-host prerequisites](https://coolify.io/docs/start-with-self-hosted) specify 2 cores, 2 GB RAM and 10 GB disk for Coolify itself. These are individual prerequisites, not combined sizing or performance guarantees.
+- Measure idle/peak RAM, CPU, storage growth, task wall time, bandwidth, model receipts, failed attempts and telemetry overhead on the pinned topology. Capture local inference compute separately if added later. No budget, target host or total resource capacity is established here.
+- Pin compatible platform and artifacts (release/commit and image digest), record upstream maintenance/release dates, transitive dependency licenses, runtime and OS versions, required accounts, quotas and update/rollback procedure. Do not install floating latest in reproducible pilots.
+- Validate the specific Antigravity CLI or standalone authentication path, account entitlement and data handling on the selected executor. A desktop sign-in does not establish eligibility for unattended use. Keep credentials inside the approved runtime and follow official authentication. [Google authentication](https://antigravity.google/docs/install/?tab=cli) · [Google terms](https://antigravity.google/terms/)
+
+## Risk and fallback register
+
+| Risk | Proposed control / fallback |
+| --- | --- |
+| External MCP too broad or lacks status/approval operations | Least privilege, restricted tool facade or explicit manual step; never bypass required human gates. |
+| ACP incompatibility, authentication or quota | Pin and test native integration; pause or evaluate OpenHands SDK or another eligible worker as a separately approved fallback. |
+| Cloud/provider privacy, model substitution or unobservable consumption | Approval and data minimization, provider restrictions, actual identity receipts when available, unknown field for missing evidence; no silent fallback. |
+| Unauthorized workspace or memory access | Separate user homes and identities, sandboxed restricted executors, scoped repositories, secrets outside workspace, negative tests. |
+| False success, duplicate tasks, incomplete recovery | Stable request IDs, reconcile persisted status before retry, independent checks, classify partial or unknown outcomes. |
+| Incomplete telemetry or sensitive payloads | Instrument explicit boundaries, correlate IDs, redact at source, measure coverage and retention; preserve research evidence separately. |
+| Unauthorized deployment or persistence loss | Staging by default, independent release authorization, revision checks, backups, health and rollback verification. |
+| License and upstream drift | Verify pinned source, service terms, dependencies and updates; review AGPL implications, keep external services replaceable. |
+
+## Research and decision boundary
+
+This is a reuse-driven integration slice, not evidence for any of C1–C4 or RQ1–RQ4. Preserve [research requirements](../02-requirements/research-requirements.md), [proposed research architecture](proposed-architecture.md), [PoC roadmap](../06-implementation/proof-of-concept-roadmap.md) and [research methodology](../07-evaluation/research-methodology.md). LangGraph, OpenHands SDK, LiteLLM, Tree-sitter, PostgreSQL, NetworkX and the other earlier candidates remain candidates for the Senet-owned research layer or comparisons. V0.1 does not settle their adoption.
+
+**Exit gate:** Review and approve scope, verify licenses/terms and pinned versions, obtain test-account and compute authorization, then execute [prototype validation plan](../06-implementation/prototype-validation-plan.md). Close each blocking failure or explicitly defer the affected capability. No accepted ADR or scientific result follows from this document alone.
+
+[Architecture](README.md) · [Technology assessment](technology-assessment.md)

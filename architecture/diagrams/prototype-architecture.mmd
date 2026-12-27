@@ -1,0 +1,29 @@
+---
+title: Proposed · Senet V0.1 integration architecture
+---
+flowchart TB
+    U["User and human approvals"]
+    H["Hermes Agent<br/>Communication, requirements, memory and history"]
+    O["OpenRouter<br/>Hermes inference"]
+    K["Kandev<br/>Engineering tasks and workflow backbone"]
+    A["Antigravity<br/>Restricted engineering executor"]
+    V["Independent verification<br/>Acceptance and regression evidence"]
+    G["GitHub<br/>Repository, review and approved revision"]
+    C["Coolify<br/>Authorized staging deployment"]
+    T["Approved OTel collector<br/>Redacted boundary events"]
+    S["SigNoz<br/>Logs, metrics and traces"]
+    U <-->|"Conversation and approvals"| H
+    H <-->|"Authorized external MCP"| K
+    H <-->|"Provider API"| O
+    K <-->|"ACP and task results"| A
+    G -->|"Authorized revision"| A
+    A -->|"Candidate changes and results"| V
+    V -->|"Verification evidence"| K
+    K -->|"Authorized reviewable change"| G
+    G -->|"Separately approved release"| C
+    H -.->|"Planned boundary events"| T
+    K -.-> T
+    A -.-> T
+    C -.-> T
+    T -->|"Allowlisted signals"| S
+    %% Proposed V0.1, external integrations not yet tested
