@@ -26,6 +26,6 @@ Balance correctness, reliability, cost and latency. Count the time and resources
 
 ## Open decisions
 
-**PR B** will address architecture and feasibility, including available hardware, provider eligibility, storage, credential handling and safe execution boundaries. **PR C** will address detailed methodology, benchmark protocols, statistical procedures, outcome definitions and acceptable trade-offs. No stack, budget threshold, benchmark suite or performance target is fixed here.
+PR B documents the proposed architecture and feasibility gates. Hardware, provider eligibility, storage, credential handling and execution boundaries still require design or verification. PR C documents the proposed evaluation framework. The final benchmark suite, thresholds, budget and statistical protocol still require pilot evidence and approval. See [architecture](../03-architecture/README.md) and [evaluation](../07-evaluation/README.md).
 
 [Requirements](README.md) · [Research requirements](research-requirements.md)
