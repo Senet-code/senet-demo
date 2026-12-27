@@ -6,6 +6,8 @@ title: V0.1 Technology Compatibility and Feasibility
 
 **Proposed · Iteration 4.1.1.** The V0.1 design under review uses Hermes for user interaction, Kandev as the engineering backbone, Antigravity for implementation, SigNoz for observability, Coolify for deployment and OpenRouter for Hermes model access. The initial prototype targets an existing authorized repository under Hypothesis B. The [Iteration 3 closure](../00-repository-intelligence/iteration-3-closure.md) is merged. Candidate adoption remains subject to review and evidence.
 
+**Scope update · Iteration 4.1.2–4.1.3.** This PR D document describes the initial integration slice; the [expanded V0.1 scope](../02-requirements/prototype-scope.md) and [functional requirements](../02-requirements/functional-requirements.md) add local Git, multi-project isolation, hybrid inference and an initial Senet-owned project knowledge graph. Later detailed design and compatibility/validation coverage must reconcile these additions; existing integration contracts and TC-01–TC-12 retain their prior status. No runtime claim follows from the scope update.
+
 **Verdict: conditionally feasible; runtime evidence pending.** Upstream documentation establishes candidate integration paths, not compatibility of selected releases or fitness for Senet. No application code, dependency lock, live integration, performance result or experiment accompanies this PR. Exact versions must be pinned and tested before adoption.
 
 ## Technology inventory

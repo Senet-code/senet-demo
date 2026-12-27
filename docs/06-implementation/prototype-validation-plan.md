@@ -6,6 +6,8 @@ title: V0.1 Prototype Validation Plan
 
 **Proposed · Iteration 4.1.1. All 12 runtime tests are NOT RUN.** These tests check integration feasibility. The existing [PoC roadmap](proof-of-concept-roadmap.md) and [experimental protocol](../07-evaluation/experimental-protocol.md) govern later research. Review the acceptance criteria and obtain approval and resources before execution.
 
+**Scope update · Iteration 4.1.2–4.1.3.** This PR D document describes the initial integration slice; the [expanded V0.1 scope](../02-requirements/prototype-scope.md) and [functional requirements](../02-requirements/functional-requirements.md) add local Git, multi-project isolation, hybrid inference and an initial Senet-owned project knowledge graph. Later detailed design and compatibility/validation coverage must reconcile these additions; existing integration contracts and TC-01–TC-12 retain their prior status. No runtime claim follows from the scope update.
+
 ## Preparation and execution order
 
 1. Record pinned versions, supported platform and official authentication path, licenses and applicable service terms, account and data approvals, executor network and mount restrictions, repository and starting revision, budget caps, timeouts and stopping rules. Use synthetic data and scoped test credentials. Preflight deny-by-default controls with no publish or deployment credentials before connecting any worker. Disable automatic starts and release triggers unless their gates can be verified.
