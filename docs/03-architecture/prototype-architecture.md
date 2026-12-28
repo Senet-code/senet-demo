@@ -8,6 +8,8 @@ title: V0.1 Prototype Architecture
 
 **Scope update · Iteration 4.1.2–4.1.3.** This PR D document describes the initial integration slice; the [expanded V0.1 scope](../02-requirements/prototype-scope.md) and [functional requirements](../02-requirements/functional-requirements.md) add local Git, multi-project isolation, hybrid inference and an initial Senet-owned project knowledge graph. Later detailed design and compatibility/validation coverage must reconcile these additions; existing integration contracts and TC-01–TC-12 retain their prior status. No runtime claim follows from the scope update.
 
+**Integration policy update · Iteration 4.1.6.** The [integration requirements](../02-requirements/integration-requirements.md) refine this initial slice: hybrid integration boundaries, asynchronous-first engineering coordination (native synchronous calls and authoritative queries remain permitted), federated state ownership, collaborative planning, layered orchestration/acceptance, idempotent critical event processing and independent authorization/verification. The older workflow below remains a candidate initial slice, not a final interface topology or a runtime claim. The specific broker, adapters, schemas and version combinations remain design and pilot decisions.
+
 ![Proposed V0.1 prototype architecture](../../assets/diagrams/prototype-architecture.svg)
 
 [Canonical Mermaid source](https://github.com/Senet-code/senet-demo/blob/main/architecture/diagrams/prototype-architecture.mmd) · [Compatibility assessment](technology-compatibility.md)
