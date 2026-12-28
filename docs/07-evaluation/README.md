@@ -24,9 +24,9 @@ title: 07. Evaluation
 | [Threats to validity](threats-to-validity.md) | Mitigation and residual uncertainty |
 | [Research paper roadmap](research-paper-roadmap.md) | Manuscript outline and evidence still needed |
 
-## Planned application verification
+## Application verification
 
-Iteration 4 will specify the application testing and validation strategy, including unit, integration, security and end-to-end tests. These tests will verify implementation behavior and safety boundaries. The research plan evaluates scientific hypotheses with controlled comparisons and benchmarks.
+[Evaluation and detailed acceptance requirements](../02-requirements/evaluation-and-acceptance-requirements.md) records the proposed V0.1 product and integration acceptance strategy, traceability, 24 acceptance-test families, 11 integrated scenarios, KPI/evidence policy and milestone exit gates. Detailed unit, integration, security and end-to-end fixtures and runtime evidence remain open. Application verification and technology compatibility remain distinct from scientific hypothesis testing under the existing research plan.
 
 ## Prerequisites
 
