@@ -1,0 +1,39 @@
+sequenceDiagram
+    actor U as Authorized developer
+    participant H as Hermes
+    participant C as Senet Core policy coordinator
+    participant E as Domain event mechanism
+    participant K as Kandev
+    participant A as Antigravity
+    participant V as Isolated verifier
+    participant P as Protected executor
+    U->>H: Clarify engineering request
+    H-->>C: Scoped request with project and revision
+    C-->>E: Context, plan and policy requests
+    E-->>C: Reviewed facts, plan evidence, resource/gate decisions
+    U->>C: Trusted approval of exact scope and plan
+    Note over C,K: Check current authority, repository state and eligible prerequisites before dispatch
+    C-->>K: Versioned plan constraints and gate evidence
+    K->>A: Dispatch authorized isolated task
+    A-->>K: Candidate and observed test output
+    K-->>C: Authoritative attempt and artifact references
+    C-->>V: Independently scoped matched baseline/candidate checks
+    opt Authorized disposable database fixture write
+        V-->>C: Request scoped fixture operation
+        C-->>P: Route to separately authorized database execution
+        P->>C: Check approved scope and current fixture state
+        P-->>V: Effect reference for independent state read-back
+    end
+    V-->>C: Independent evidence
+    alt Mandatory evidence absent, stale or failed
+        C-->>K: Block affected work and reconcile before any bounded retry
+        C-->>H: Explain blocked or incomplete outcome
+    else Independently accepted exact integrated candidate
+        C-->>H: Report evidence and request separate protected-action approval
+        U->>C: Trusted specific approval when required
+        C-->>P: Exact scoped action request
+        P->>C: Verify current approval, scope and state at effect
+        Note over P,C: Execute only after applicable gates pass, then reconcile actual effects
+        P-->>C: Independent effect evidence or unknown/blocked
+        C-->>H: Authoritative delivery outcome
+    end

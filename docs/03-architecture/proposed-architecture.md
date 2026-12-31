@@ -6,6 +6,8 @@ title: Proposed Architecture
 
 **Proposed.** These layers describe responsibilities for Hypothesis B on existing repositories. The repository baseline and documentation build are **Confirmed**. Integration and performance are **Unknown**. The expectation that replaceable boundaries improve feasibility is **Inferred** and requires the adapter experiments. Hypothesis A remains the long-term direction. See the [PR A gap analysis and C1–C4](../01-project-overview/research-gap-analysis.md) and [RR1–RR8](../02-requirements/research-requirements.md).
 
+**V0.1 design distinction · Iteration 4.2.1.** The [detailed V0.1 logical architecture](detailed-architecture.md) uses Hermes, Kandev and Antigravity as candidate integration slice with Senet-owned intelligence and policy. LangGraph, OpenHands SDK, LiteLLM and other choices below describe earlier research candidates, not the adopted V0.1 runtime or a second orchestrator. PoCs may revisit alternatives only under reviewed decisions.
+
 ![Proposed layered system architecture](../../assets/diagrams/system-architecture.svg)
 
 | Layer | Responsibilities | Inputs and outputs |

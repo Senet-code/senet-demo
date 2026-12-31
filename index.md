@@ -22,7 +22,7 @@ The [research questions and hypotheses](docs/02-requirements/research-requiremen
 
 ## Technical feasibility and architecture
 
-Review the [feasibility assessment and risks](docs/01-project-overview/feasibility-analysis.md), the [proposed system architecture](docs/03-architecture/proposed-architecture.md) and the [proof-of-concept gates](docs/06-implementation/proof-of-concept-roadmap.md).
+Review the [feasibility assessment and risks](docs/01-project-overview/feasibility-analysis.md), the [proposed system architecture](docs/03-architecture/proposed-architecture.md), the [V0.1 detailed logical architecture](docs/03-architecture/detailed-architecture.md) and the [proof-of-concept gates](docs/06-implementation/proof-of-concept-roadmap.md).
 
 ## Research evaluation
 
@@ -41,7 +41,7 @@ Start here to understand the verified state of the repository:
 
 ### Architecture Diagrams
 
-Diagrams are authored in Mermaid (`architecture/diagrams/*.mmd`) and automatically rendered to SVG (`assets/diagrams/*.svg`) during the GitHub Pages build.
+Conventional diagrams are authored in Mermaid (`architecture/diagrams/*.mmd`) and automatically rendered to SVG (`assets/diagrams/*.svg`) during the GitHub Pages build. The [C4 model](architecture/c4/workspace.dsl) passed local Structurizr validation. Its export and publishing workflow remains a tooling decision.
 
 #### Repository Map at the PR A Baseline
 
@@ -63,8 +63,8 @@ Diagrams are authored in Mermaid (`architecture/diagrams/*.mmd`) and automatical
 | --- | --- | --- | --- |
 | 00 | [Repository Intelligence](docs/00-repository-intelligence/README.md) | Inventory, map, sketch and repository gaps | Populated |
 | 01 | [Project Overview](docs/01-project-overview/README.md) | Product direction, comparisons and candidate research contributions | Populated |
-| 02 | [Requirements](docs/02-requirements/README.md) | Research questions, evidence requirements and scope boundaries | Initial research scope |
-| 03 | [Architecture](docs/03-architecture/README.md) | System layers, three graph representations, technology and security assessment | Proposed |
+| 02 | [Requirements](docs/02-requirements/README.md) | Research questions, evidence requirements and scope boundaries | V0.1 requirements baseline |
+| 03 | [Architecture](docs/03-architecture/README.md) | V0.1 logical architecture, C4 model, graph representations, technology and security assessment | Proposed |
 | 04 | [Model Infrastructure](docs/04-model-infrastructure/README.md) | Hybrid provider access, allocation and credential boundaries | Proposed |
 | 05 | [Agent Workflow](docs/05-agent-workflow/README.md) | Logical roles, execution adapters and selective replanning | Proposed |
 | 06 | [Implementation](docs/06-implementation/README.md) | Seven proofs of concept and a 36-week planning scenario | Proposed |

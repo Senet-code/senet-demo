@@ -12,6 +12,8 @@ title: Project Graph Architecture
 | Graph G2 · Task Dependency Graph | Planner, with the orchestrator controlling publication and revision. Lives across a change request and its replans. | Save plan versions and their source facts, prerequisites, assignments and checks. Readiness requires known, satisfied prerequisites under the active revision. |
 | Graph G3 · Execution Workflow Graph | Workflow runtime checkpoints under Senet policy. Lives for one run and its resumable attempts. | Checkpoint control flow and references to the active plan and project evidence. Record attempts and side-effect receipts. Recheck authorization, budget and repository revision before resuming. |
 
+**V0.1 design distinction · Iteration 4.2.1.** Under the [detailed architecture](detailed-architecture.md), Core owns reviewed graph facts and plan policy; Kandev owns execution lifecycle and authoritative attempt records. Graph G3 represents runtime state and references, not a competing Core workflow runtime. LangGraph below remains a historical research candidate. New or materially changed graph facts require authorized review as specified in security requirements; stale/unknown necessary context blocks affected work until reconciliation.
+
 ## Graph G1 · Project Knowledge Graph
 
 ![Proposed project knowledge graph with illustrative relationships](../../assets/diagrams/project-knowledge-graph.svg)

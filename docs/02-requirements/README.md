@@ -27,7 +27,7 @@ This section translates the [candidate research gaps](../01-project-overview/res
 
 ## Planned Documents
 
-- **Planned:** Executable test fixtures, detailed architecture/design contracts and implementation evidence.
+- [V0.1 detailed logical architecture](../03-architecture/detailed-architecture.md) records the Iteration 4.2.1 design proposal; detailed interface/persistence specifications, executable fixtures and runtime evidence remain planned.
 
 ---
 
