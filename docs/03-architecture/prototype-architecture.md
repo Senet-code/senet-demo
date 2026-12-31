@@ -10,6 +10,8 @@ title: V0.1 Prototype Architecture
 
 **Integration policy update · Iteration 4.1.6.** The [integration requirements](../02-requirements/integration-requirements.md) refine this initial slice: hybrid integration boundaries, asynchronous-first engineering coordination (native synchronous calls and authoritative queries remain permitted), federated state ownership, collaborative planning, layered orchestration/acceptance, idempotent critical event processing and independent authorization/verification. The older workflow below remains a candidate initial slice, not a final interface topology or a runtime claim. The specific broker, adapters, schemas and version combinations remain design and pilot decisions.
 
+**Logical design update · Iteration 4.2.1 (PR J).** The [detailed architecture](detailed-architecture.md) and [ADR 0001](../../architecture/decisions/0001-v01-logical-architecture.md) refine this slice into modular Core, asynchronous-first internal coordination, Core-coordinated isolated verification and specialized protected execution. The earlier diagram is a historical integration sketch, not an authoritative detailed topology. All runtime and compatibility verification remains open.
+
 ![Proposed V0.1 prototype architecture](../../assets/diagrams/prototype-architecture.svg)
 
 [Canonical Mermaid source](https://github.com/Senet-code/senet-demo/blob/main/architecture/diagrams/prototype-architecture.mmd) · [Compatibility assessment](technology-compatibility.md)

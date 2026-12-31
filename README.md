@@ -15,7 +15,7 @@ A demo repository for **Senet**, a graduation-project platform intended to suppo
 | **Documentation & Governance** | **Confirmed (Active)** | Root governance ([`AGENTS.md`](AGENTS.md)), Repository Intelligence docs ([`docs/00-repository-intelligence/`](docs/00-repository-intelligence/README.md)), and baseline Mermaid diagrams ([`architecture/diagrams/`](architecture/diagrams/repository-map.mmd)) are present on `main`. |
 | **Research direction** | **Confirmed direction, proposed capabilities** | [Start with the Project-Aware Adaptive Engineering Platform](docs/01-project-overview/product-positioning.md) and progressively extend it toward a Full Agentic Software Factory. |
 | **Application Implementation** | **Confirmed (Not Yet Started)** | `src/` and `tests/` contain only placeholders. The [Pages workflow](.github/workflows/pages.yml) builds documentation. There is no application manifest, test suite or runtime. |
-| **Platform & Model Integrations** | **Proposed (Not Implemented)** | Agentic SDLC automation and model integrations (direct provider APIs, LiteLLM, OmniRoute, Ollama, user-provided API keys, adaptive routing) described in [`AGENTS.md`](AGENTS.md) are project intentions, not implemented features. |
+| **Platform & Model Integrations** | **Proposed (Not Implemented)** | The [V0.1 logical architecture](docs/03-architecture/detailed-architecture.md) refines the proposed Hermes/Kandev/Antigravity, hybrid inference, SigNoz and Coolify slice. Earlier research runtime and model candidates remain alternatives, not deployed features. |
 | **Technical feasibility** | **Conditional** | The [feasibility assessment](docs/01-project-overview/feasibility-analysis.md) identifies resource measurements and proof-of-concept gates for the [proposed architecture](docs/03-architecture/proposed-architecture.md). |
 
 ---
@@ -29,7 +29,7 @@ All technical documentation is organized into eight numbered sections under `doc
 | **00. Repository Intelligence** | [Repository Intelligence](docs/00-repository-intelligence/README.md) | Baselines and [repository gap analysis](docs/00-repository-intelligence/gap-analysis.md) |
 | **01. Project Overview** | [Project Overview](docs/01-project-overview/README.md) | Positioning, capabilities, comparisons and [candidate research gaps](docs/01-project-overview/research-gap-analysis.md) |
 | **02. Requirements** | [Requirements](docs/02-requirements/README.md) | Scope, constraints and [preliminary hypotheses](docs/02-requirements/research-requirements.md) |
-| **03. Architecture** | [Architecture](docs/03-architecture/README.md) | Proposed layers, graphs, technology assessment and security |
+| **03. Architecture** | [Architecture](docs/03-architecture/README.md) | Proposed V0.1 detailed logical architecture, C4 model, graphs, technology assessment and security |
 | **04. Model Infrastructure** | [Model Infrastructure](docs/04-model-infrastructure/README.md) | Proposed hybrid access and adaptive allocation |
 | **05. Agent Workflow** | [Agent Workflow](docs/05-agent-workflow/README.md) | Proposed roles, execution and selective replanning |
 | **06. Implementation** | [Implementation](docs/06-implementation/README.md) | Proposed proofs of concept and roadmap |
@@ -45,13 +45,13 @@ All technical documentation is organized into eight numbered sections under `doc
   - [Proposed architecture and planning diagrams](docs/03-architecture/README.md) — rendered figures are embedded where each proposal is described.
 - **Rendered Diagrams (GitHub Pages):** View rendered SVGs visually in the [Documentation Portal](https://senet-code.github.io/senet-demo/).
 - **Architecture Decision Records (`architecture/decisions/`):**
-  - Reserved for durable ADRs per [`AGENTS.md`](AGENTS.md) §5 (currently empty; no ADRs have been recorded yet).
+  - [ADR 0001 — V0.1 logical architecture](architecture/decisions/0001-v01-logical-architecture.md) records the ten maintainer-confirmed design choices. Repository adoption is subject to PR J review.
 
 ---
 
 ## Diagram Rendering & GitHub Pages Publishing
 
-- **Source of Truth:** Author and edit diagrams as `.mmd` files in `architecture/diagrams/`. Do not commit generated `.svg` files (`assets/diagrams/` is ignored by Git).
+- **Diagram sources.** Author conventional diagrams as `.mmd` files in `architecture/diagrams/`. The [C4 workspace](architecture/c4/workspace.dsl) is the proposed model source for C4 views. See the [Structurizr validation and tooling assessment](docs/03-architecture/detailed-architecture.md#5-c4-and-conventional-documentation). The Pages workflow renders the conventional sources. Generated SVGs remain ignored.
 - **Automated SVG Generation:** During CI builds, [`scripts/diagrams/render-diagrams.mjs`](scripts/diagrams/render-diagrams.mjs) discovers every `architecture/diagrams/*.mmd` file and renders a matching SVG into `assets/diagrams/` using the pinned `@mermaid-js/mermaid-cli` dependency in [`scripts/diagrams/package.json`](scripts/diagrams/package.json). Any invalid Mermaid syntax fails the build.
 - **Adding or Modifying a Diagram:**
   1. Add or update `architecture/diagrams/<name>.mmd`.

@@ -1,0 +1,27 @@
+flowchart TD
+    U["Authorized developer"] --> H["Hermes Agent: interaction and curated memory"]
+    U --> A["Trusted review and approval"]
+    H <-->|"Scoped requests and status"| K["Kandev: execution lifecycle"]
+    H <-->|"Policy and context"| C
+    H --> M["OpenRouter and eligible local inference"]
+    subgraph S["Senet-owned logical system"]
+        A --> C["Modular Core: policy, project facts and acceptance"]
+        C <--> D["Domain-owned durable state"]
+        C --> V["Independent isolated verification jobs"]
+        V -->|"Independent evidence"| C
+        C --> G["Protected Git execution"]
+        C --> B["Protected database execution"]
+        C --> R["Protected deployment execution"]
+    end
+    C <-->|"Constraints, attempts and eligibility"| K
+    K -->|"Restricted execution"| W["Antigravity"]
+    W --> N["Native eligible inference"]
+    W -->|"Isolated workspace only"| Git["Git / GitHub"]
+    W -->|"Authorized read-only if applicable"| DB["Application database"]
+    V -->|"Independent authorized read-back"| DB
+    G -->|"Scoped publication and read-back"| Git
+    B -->|"Authorized mutations, including fixture writes"| DB
+    R -->|"Approved immutable staging release"| Co["Coolify"]
+    H -. "Redacted signals" .-> O["SigNoz"]
+    K -. "Redacted signals" .-> O
+    C -. "Redacted signals" .-> O
